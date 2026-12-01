@@ -17,7 +17,7 @@ import pandas as pd
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "raw"
 DATA_DIR = PROJECT_ROOT / "data"
-DASHBOARD_DIR = PROJECT_ROOT / "dashboard"
+DASHBOARD_DIR = PROJECT_ROOT / "docs"
 SCRIPTS_DIR = PROJECT_ROOT / "scripts"
 XLSX_PATH = DATA_DIR / "problems.xlsx"
 
