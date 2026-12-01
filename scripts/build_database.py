@@ -34,17 +34,22 @@ def slug_from_url(url: str) -> str:
     return tail
 
 
-def load_classification(date_str: str) -> dict:
+def load_classification(date_str: str):
+    """Returns (classification_dict_or_None, used_auto_fallback: bool).
+    If scripts/classify_<date>.py exists (a human/Claude review pass), use it.
+    Otherwise return None and let the caller classify article-by-article with
+    the zero-dependency keyword classifier in classify_auto.py.
+    """
     mod_path = SCRIPTS_DIR / f"classify_{date_str}.py"
     if not mod_path.exists():
-        print(f"ERROR: no classification file found at {mod_path}", file=sys.stderr)
-        print("Run the classification step first (Claude reads raw/articles_<date>.json "
-              "and writes scripts/classify_<date>.py with a CLASSIFICATION dict).", file=sys.stderr)
-        sys.exit(1)
+        print(f"No {mod_path} found -- falling back to scripts/classify_auto.py "
+              f"(keyword-based, lower nuance). A manual/Claude review pass can "
+              f"overwrite it later with a proper classify_{date_str}.py.", file=sys.stderr)
+        return None, True
     spec = importlib.util.spec_from_file_location(f"classify_{date_str}", mod_path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.CLASSIFICATION
+    return mod.CLASSIFICATION, False
 
 
 def main():
@@ -58,13 +63,20 @@ def main():
         print(f"ERROR: {raw_path} not found. Run scrape_bhaskar.py first.", file=sys.stderr)
         sys.exit(1)
     articles = json.loads(raw_path.read_text(encoding="utf-8"))
-    classification = load_classification(date_str)
+    classification, used_auto = load_classification(date_str)
+    if used_auto:
+        from classify_auto import classify as auto_classify
 
     rows = []
     unclassified = []
+    auto_classified_count = 0
     for art in articles:
         key = slug_from_url(art["url"])
-        cls = classification.get(key)
+        if used_auto:
+            cls = auto_classify(art["headline_hi"])
+            auto_classified_count += 1
+        else:
+            cls = classification.get(key)
         if cls is None:
             unclassified.append(art["url"])
             continue
@@ -98,7 +110,8 @@ def main():
 
     combined = combined.sort_values(["date", "district"]).reset_index(drop=True)
     combined.to_excel(XLSX_PATH, index=False)
-    print(f"OK: wrote {len(combined)} total rows ({len(new_df)} from this run) to {XLSX_PATH}")
+    method_note = f"auto-classified ({auto_classified_count} via keyword rules)" if used_auto else "manually/Claude-classified"
+    print(f"OK: wrote {len(combined)} total rows ({len(new_df)} from this run, {method_note}) to {XLSX_PATH}")
 
     build_dashboard_data(combined)
 
