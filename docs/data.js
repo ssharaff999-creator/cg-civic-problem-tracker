@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-01T23:43:33",
+  "generated_at": "2026-12-01T18:17:08",
   "total_articles_seen": 76,
   "total_civic_problems": 37,
   "date_range": [
