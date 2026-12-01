@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chhattisgarh Civic Problem Tracker</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --page:           #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --grid:           #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+    --series-1:       #2a78d6; /* blue */
+    --series-2:       #eb6834; /* orange */
+    --series-3:       #1baf7a; /* aqua */
+    --series-4:       #eda100; /* yellow */
+    --series-5:       #e87ba4; /* magenta */
+    --series-6:       #008300; /* green */
+    --series-7:       #4a3aa7; /* violet */
+    --series-8:       #e34948; /* red */
+    --status-good:    #0ca30c;
+    --status-warning: #fab219;
+    --status-serious: #ec835a;
+    --status-critical:#d03b3b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface-1:      #1a1a19;
+      --page:           #0d0d0d;
+      --text-primary:   #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted:     #898781;
+      --grid:           #2c2c2a;
+      --baseline:       #383835;
+      --border:         rgba(255,255,255,0.10);
+      --series-1:       #3987e5;
+      --series-2:       #d95926;
+      --series-3:       #199e70;
+      --series-4:       #c98500;
+      --series-5:       #d55181;
+      --series-6:       #008300;
+      --series-7:       #9085e9;
+      --series-8:       #e66767;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --grid:           #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-1:       #3987e5;
+    --series-2:       #d95926;
+    --series-3:       #199e70;
+    --series-4:       #c98500;
+    --series-5:       #d55181;
+    --series-6:       #008300;
+    --series-7:       #9085e9;
+    --series-8:       #e66767;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+  header { margin-bottom: 20px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .subtitle { color: var(--text-secondary); font-size: 13px; }
+  .meta { color: var(--text-muted); font-size: 12px; margin-top: 6px; }
+
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 20px 0; }
+  .tile {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .tile .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
+  .tile .value { font-size: 28px; font-weight: 600; }
+  .tile .hint { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .card {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .card h2 { font-size: 14px; margin: 0 0 14px; }
+  .card h2 .count { color: var(--text-muted); font-weight: 400; }
+
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; cursor: default; }
+  .bar-label { flex: 0 0 230px; font-size: 12px; color: var(--text-secondary); text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { flex: 1; position: relative; height: 16px; }
+  .bar-fill {
+    position: absolute; top: 0; left: 0; height: 100%;
+    background: var(--series-1); border-radius: 4px;
+    transition: filter .1s;
+  }
+  .bar-row:hover .bar-fill { filter: brightness(1.12); }
+  .bar-value { flex: 0 0 34px; font-size: 12px; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { text-align: left; color: var(--text-muted); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: .02em; padding: 6px 10px; border-bottom: 1px solid var(--grid); position: sticky; top: 0; background: var(--surface-1); }
+  td { padding: 7px 10px; border-bottom: 1px solid var(--grid); color: var(--text-secondary); vertical-align: top; }
+  td.primary { color: var(--text-primary); }
+  tr:hover td { background: rgba(127,127,127,0.05); }
+  .table-wrap { max-height: 480px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+
+  .pill { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 11px; border: 1px solid var(--border); white-space: nowrap; }
+  .sev-High { color: var(--status-critical); border-color: var(--status-critical); }
+  .sev-Medium { color: var(--status-warning); border-color: var(--status-warning); }
+  .sev-Low { color: var(--text-muted); }
+
+  .filters { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  select, input[type=text] {
+    background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+    border-radius: 6px; padding: 6px 10px; font-size: 12.5px; font-family: inherit;
+  }
+
+  .opp-card { border-left: 3px solid var(--series-1); padding-left: 14px; margin-bottom: 18px; }
+  .opp-card h3 { margin: 0 0 4px; font-size: 14px; }
+  .opp-card .badge { display: inline-block; font-size: 11px; color: var(--text-muted); margin-bottom: 6px; }
+  .opp-card p { margin: 4px 0; color: var(--text-secondary); line-height: 1.5; }
+  .opp-card .label-inline { color: var(--text-primary); font-weight: 600; }
+
+  footer { margin-top: 30px; color: var(--text-muted); font-size: 11px; }
+  a { color: var(--series-1); text-decoration: none; }
+
+  @media (max-width: 860px) {
+    .tiles { grid-template-columns: repeat(2, 1fr); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chhattisgarh Civic Problem Tracker</h1>
+    <div class="subtitle">Daily recurring-problem repository from Dainik Bhaskar's Chhattisgarh section — administration, citizen services, corruption, municipal issues.</div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h2>Civic problems by category <span class="count" id="cat-count"></span></h2>
+      <div id="chart-category"></div>
+    </div>
+    <div class="card">
+      <h2>Civic problems by district <span class="count" id="dist-count"></span></h2>
+      <div id="chart-district"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px;">
+    <h2>Recurring themes (seen 2+ times) — candidates for product focus</h2>
+    <div id="themes"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px;">
+    <h2>Problem repository</h2>
+    <div class="filters">
+      <select id="f-category"><option value="">All categories</option></select>
+      <select id="f-district"><option value="">All districts</option></select>
+      <select id="f-severity"><option value="">All severities</option></select>
+      <input type="text" id="f-search" placeholder="Search headline/summary…" />
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th>Date</th><th>District</th><th>Category</th><th>Severity</th><th>Summary</th><th>Source</th>
+        </tr></thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card" id="opportunities">
+    <h2>Startup product candidates (from recurring patterns)</h2>
+    <div id="opp-body"></div>
+  </div>
+
+  <footer>
+    Source: Dainik Bhaskar (bhaskar.com), Chhattisgarh section. Headlines are summarized in-house, not reproduced verbatim.
+    Generated <span id="gen-time"></span>.
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script src="opportunities.js"></script>
+<script>
+(function () {
+  const D = window.DASHBOARD_DATA || { records: [], by_category: [], by_district: [], recurring_themes: [], total_articles_seen: 0, total_civic_problems: 0, date_range: [] };
+
+  document.getElementById("meta").textContent =
+    `Tracking since ${D.date_range[0] || "—"} · last updated ${D.generated_at || "—"}`;
+  document.getElementById("gen-time").textContent = D.generated_at || "—";
+
+  const daysTracked = new Set(D.records.map(r => r.date)).size;
+  const topCategory = D.by_category[0] ? D.by_category[0][0] : "—";
+
+  const tiles = [
+    { label: "Articles scanned", value: D.total_articles_seen, hint: "all headlines fetched" },
+    { label: "Civic problems flagged", value: D.total_civic_problems, hint: `${Math.round(100 * D.total_civic_problems / Math.max(D.total_articles_seen,1))}% of articles` },
+    { label: "Days tracked", value: daysTracked, hint: "toward the 7-day trial" },
+    { label: "Top category", value: topCategory, hint: `${D.by_category[0] ? D.by_category[0][1] : 0} items` },
+  ];
+  document.getElementById("tiles").innerHTML = tiles.map(t =>
+    `<div class="tile"><div class="label">${t.label}</div><div class="value">${t.value}</div><div class="hint">${t.hint}</div></div>`
+  ).join("");
+
+  function renderBars(containerId, data, maxN) {
+    const rows = data.slice(0, maxN);
+    const max = Math.max(...rows.map(r => r[1]), 1);
+    document.getElementById(containerId).innerHTML = rows.map(([label, count]) => `
+      <div class="bar-row" title="${label}: ${count}">
+        <div class="bar-label">${label}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${(count/max*100).toFixed(1)}%"></div></div>
+        <div class="bar-value">${count}</div>
+      </div>`).join("");
+  }
+  renderBars("chart-category", D.by_category, 10);
+  renderBars("chart-district", D.by_district, 10);
+  document.getElementById("cat-count").textContent = `(${D.by_category.length})`;
+  document.getElementById("dist-count").textContent = `(${D.by_district.length})`;
+
+  document.getElementById("themes").innerHTML = D.recurring_themes.length
+    ? D.recurring_themes.map(t => `<span class="pill" style="margin:3px 6px 3px 0;">${t.theme.replace(/_/g," ")} · ${t.count}</span>`).join("")
+    : `<span style="color:var(--text-muted)">No theme has repeated yet — check back after a few more days.</span>`;
+
+  // Filters + table
+  const catSel = document.getElementById("f-category");
+  const distSel = document.getElementById("f-district");
+  const sevSel = document.getElementById("f-severity");
+  const search = document.getElementById("f-search");
+  const tbody = document.getElementById("table-body");
+
+  [...new Set(D.records.map(r => r.category))].sort().forEach(c => catSel.insertAdjacentHTML("beforeend", `<option value="${c}">${c}</option>`));
+  [...new Set(D.records.map(r => r.district))].sort().forEach(d => distSel.insertAdjacentHTML("beforeend", `<option value="${d}">${d}</option>`));
+  ["High","Medium","Low"].forEach(s => sevSel.insertAdjacentHTML("beforeend", `<option value="${s}">${s}</option>`));
+
+  function renderTable() {
+    const cat = catSel.value, dist = distSel.value, sev = sevSel.value, q = search.value.toLowerCase();
+    const rows = D.records.filter(r =>
+      (!cat || r.category === cat) &&
+      (!dist || r.district === dist) &&
+      (!sev || r.severity === sev) &&
+      (!q || (r.summary_en + " " + r.headline_hi).toLowerCase().includes(q))
+    );
+    tbody.innerHTML = rows.map(r => `
+      <tr>
+        <td>${r.date}</td>
+        <td class="primary">${r.district}</td>
+        <td>${r.category}</td>
+        <td><span class="pill sev-${r.severity}">${r.severity}</span></td>
+        <td class="primary">${r.summary_en}</td>
+        <td><a href="${r.url}" target="_blank" rel="noopener">source ↗</a></td>
+      </tr>`).join("") || `<tr><td colspan="6" style="color:var(--text-muted)">No matching rows.</td></tr>`;
+  }
+  [catSel, distSel, sevSel, search].forEach(el => el.addEventListener("input", renderTable));
+  renderTable();
+
+  // Startup opportunities (populated from opportunities.js, separate from raw data)
+  const opp = window.STARTUP_OPPORTUNITIES || [];
+  document.getElementById("opp-body").innerHTML = opp.length ? opp.map(o => `
+    <div class="opp-card">
+      <h3>${o.title}</h3>
+      <div class="badge">Based on: ${o.based_on}</div>
+      <p><span class="label-inline">Problem:</span> ${o.problem}</p>
+      <p><span class="label-inline">Product:</span> ${o.product}</p>
+      <p><span class="label-inline">Demo in days:</span> ${o.demo}</p>
+    </div>`).join("") : `<p style="color:var(--text-muted)">Will populate once a few days of data show stable recurring patterns.</p>`;
+})();
+</script>
+</body>
+</html>
