@@ -130,6 +130,7 @@
   }
 
   .opp-card { border-left: 3px solid var(--series-1); padding-left: 14px; margin-bottom: 18px; }
+  .opp-card.lead { border-left-color: var(--series-4); background: rgba(237,161,0,0.06); border-radius: 0 8px 8px 0; padding: 12px 14px 12px 14px; }
   .opp-card h3 { margin: 0 0 4px; font-size: 14px; }
   .opp-card .badge { display: inline-block; font-size: 11px; color: var(--text-muted); margin-bottom: 6px; }
   .opp-card p { margin: 4px 0; color: var(--text-secondary); line-height: 1.5; }
@@ -276,12 +277,16 @@
   // Startup opportunities (populated from opportunities.js, separate from raw data)
   const opp = window.STARTUP_OPPORTUNITIES || [];
   document.getElementById("opp-body").innerHTML = opp.length ? opp.map(o => `
-    <div class="opp-card">
-      <h3>${o.title}</h3>
+    <div class="opp-card${o.lead ? ' lead' : ''}">
+      <h3>${o.lead ? '🏆 ' : ''}${o.title}</h3>
       <div class="badge">Based on: ${o.based_on}</div>
+      ${o.why_now ? `<p><span class="label-inline">Why now:</span> ${o.why_now}</p>` : ''}
       <p><span class="label-inline">Problem:</span> ${o.problem}</p>
       <p><span class="label-inline">Product:</span> ${o.product}</p>
+      ${o.buyer ? `<p><span class="label-inline">Who pays, and how fast:</span> ${o.buyer}</p>` : ''}
+      ${o.revenue ? `<p><span class="label-inline">Revenue model:</span> ${o.revenue}</p>` : ''}
       <p><span class="label-inline">Demo in days:</span> ${o.demo}</p>
+      ${o.first_move ? `<p><span class="label-inline">First move this week:</span> ${o.first_move}</p>` : ''}
     </div>`).join("") : `<p style="color:var(--text-muted)">Will populate once a few days of data show stable recurring patterns.</p>`;
 })();
 </script>

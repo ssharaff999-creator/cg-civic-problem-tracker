@@ -8,17 +8,26 @@ an existing scripts/classify_<date>.py file over this fallback.
 import re
 
 # (category, theme, severity, keywords) -- checked in order, first match wins.
+# Waste/drainage split out from the generic municipal bucket on purpose: it is
+# the single most repeated, cross-district pain point in this dataset (garbage
+# collection + open drains), and now an active civic-election issue (Dec 2026
+# Nagar Nigam/Nagar Panchayat polls) -- worth tracking as its own signal, not
+# diluted into "municipal_issue_auto".
 RULES = [
     ("Corruption & Financial Fraud", "financial_fraud_auto", "High",
      ["घोटाल", "ठगी", "ठगे", "ठग", "धोखाधड़ी", "गबन", "फर्जी", "स्कैम", "हिसाब नहीं",
       "रिश्वत", "भ्रष्टाचार", "बेटिंग", "सट्टा"]),
+    ("Municipal Governance & Urban Infrastructure", "waste_management_failure", "High",
+     ["कचरा", "कूड़ा", "सफाई नहीं", "सफाई व्यवस्था", "गंदगी", "स्वच्छता"]),
+    ("Municipal Governance & Urban Infrastructure", "drainage_failure", "High",
+     ["नाली", "नाला", "बजबजा", "सीवर"]),
     ("Education & Schools", "school_issue_auto", "Medium",
      ["स्कूल", "शिक्षक", "टीचर", "परीक्षा", "नकल", "परीक्षार्थी", "प्रिंसिपल", "मध्यान"]),
     ("Healthcare & Public Health", "health_facility_issue_auto", "Medium",
      ["अस्पताल", "स्वास्थ्य", "मरीज", "डॉक्टर", "एचआईवी", "hiv", "बर्ड फ्लू", "स्वाइन फ्लू",
       "वैक्सीन", "निरीक्षण", "एनक्वास", "दवा"]),
-    ("Water Supply & Sanitation", "water_sanitation_issue_auto", "Medium",
-     ["पानी", "जलसंकट", "बोरवेल", "नाली", "सफाई", "गंदगी", "टंकी", "टैंकर"]),
+    ("Water Supply & Sanitation", "water_supply_issue_auto", "Medium",
+     ["पानी", "जलसंकट", "बोरवेल", "टंकी", "टैंकर", "पाइपलाइन"]),
     ("Municipal Governance & Urban Infrastructure", "municipal_issue_auto", "Medium",
      ["नगर निगम", "नगर पंचायत", "निगम", "पालिका", "सड़क", "पुल", "अंडरब्रिज",
       "डामरीकरण", "गुमटी", "अतिक्रमण", "टेंडर", "मेयर", "महापौर", "पार्षद"]),
