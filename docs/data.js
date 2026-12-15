@@ -1,31 +1,31 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-14T19:52:20",
-  "total_articles_seen": 1032,
-  "total_civic_problems": 437,
+  "generated_at": "2026-12-15T23:37:41",
+  "total_articles_seen": 1115,
+  "total_civic_problems": 469,
   "date_range": [
     "2026-12-01",
-    "2026-12-14"
+    "2026-12-15"
   ],
   "by_category": [
     [
       "Municipal Governance & Urban Infrastructure",
-      133
-    ],
-    [
-      "Education & Schools",
-      57
+      143
     ],
     [
       "Healthcare & Public Health",
-      56
+      61
+    ],
+    [
+      "Education & Schools",
+      60
     ],
     [
       "Public Protest & Citizen Grievance",
-      52
+      56
     ],
     [
       "Corruption & Financial Fraud",
-      45
+      50
     ],
     [
       "Water Supply & Sanitation",
@@ -33,11 +33,11 @@ window.DASHBOARD_DATA = {
     ],
     [
       "Agriculture & Farmer Welfare",
-      27
+      31
     ],
     [
       "Wildlife & Forest Governance",
-      17
+      18
     ],
     [
       "Public Safety & Infrastructure Hazards",
@@ -50,16 +50,16 @@ window.DASHBOARD_DATA = {
   ],
   "by_district": [
     [
-      "rajnandgaon",
-      54
+      "raipur",
+      61
     ],
     [
-      "raipur",
-      53
+      "rajnandgaon",
+      59
     ],
     [
       "ambikapur",
-      47
+      48
     ],
     [
       "balod",
@@ -71,7 +71,7 @@ window.DASHBOARD_DATA = {
     ],
     [
       "dhamtari",
-      26
+      27
     ],
     [
       "kabirdham",
@@ -79,18 +79,26 @@ window.DASHBOARD_DATA = {
     ],
     [
       "raigarh",
-      22
+      24
     ],
     [
       "janjgir",
-      16
+      17
     ],
     [
       "jashpur",
-      12
+      13
     ],
     [
       "balrampur",
+      11
+    ],
+    [
+      "baloda",
+      10
+    ],
+    [
+      "bemetara",
       10
     ],
     [
@@ -98,58 +106,50 @@ window.DASHBOARD_DATA = {
       10
     ],
     [
-      "bemetara",
+      "bilaspur",
       9
     ],
     [
-      "baloda",
-      8
+      "surajpur",
+      9
     ],
     [
-      "bilaspur",
-      8
+      "durg-bhilai",
+      9
+    ],
+    [
+      "kanker",
+      9
     ],
     [
       "manendragarh-chirmiri-bharatpur",
       8
     ],
     [
-      "durg-bhilai",
-      8
-    ],
-    [
       "kondagaon",
-      7
-    ],
-    [
-      "surajpur",
-      7
-    ],
-    [
-      "bastar",
       7
     ]
   ],
   "by_theme": [
     [
       "municipal_issue_auto",
-      125
-    ],
-    [
-      "school_issue_auto",
-      52
+      133
     ],
     [
       "health_facility_issue_auto",
-      50
+      55
+    ],
+    [
+      "school_issue_auto",
+      55
     ],
     [
       "protest_grievance_auto",
-      49
+      53
     ],
     [
       "financial_fraud_auto",
-      40
+      45
     ],
     [
       "water_sanitation_issue_auto",
@@ -157,15 +157,19 @@ window.DASHBOARD_DATA = {
     ],
     [
       "farmer_grievance_auto",
-      26
+      30
     ],
     [
       "wildlife_issue_auto",
-      14
+      15
     ],
     [
       "admin_accountability_auto",
       5
+    ],
+    [
+      "waste_management_failure",
+      4
     ],
     [
       "safety_hazard_auto",
@@ -173,10 +177,6 @@ window.DASHBOARD_DATA = {
     ],
     [
       "examination_fraud",
-      2
-    ],
-    [
-      "waste_management_failure",
       2
     ],
     [
@@ -454,32 +454,41 @@ window.DASHBOARD_DATA = {
       "Municipal Governance & Urban Infrastructure": 11,
       "Public Protest & Citizen Grievance": 2,
       "Agriculture & Farmer Welfare": 1
+    },
+    "2026-12-15": {
+      "Education & Schools": 3,
+      "Municipal Governance & Urban Infrastructure": 10,
+      "Agriculture & Farmer Welfare": 4,
+      "Healthcare & Public Health": 5,
+      "Corruption & Financial Fraud": 5,
+      "Public Protest & Citizen Grievance": 4,
+      "Wildlife & Forest Governance": 1
     }
   },
   "recurring_themes": [
     {
       "theme": "municipal_issue_auto",
-      "count": 125,
+      "count": 133,
       "category": "Municipal Governance & Urban Infrastructure"
     },
     {
-      "theme": "school_issue_auto",
-      "count": 52,
-      "category": "Education & Schools"
-    },
-    {
       "theme": "health_facility_issue_auto",
-      "count": 50,
+      "count": 55,
       "category": "Healthcare & Public Health"
     },
     {
+      "theme": "school_issue_auto",
+      "count": 55,
+      "category": "Education & Schools"
+    },
+    {
       "theme": "protest_grievance_auto",
-      "count": 49,
+      "count": 53,
       "category": "Public Protest & Citizen Grievance"
     },
     {
       "theme": "financial_fraud_auto",
-      "count": 40,
+      "count": 45,
       "category": "Corruption & Financial Fraud"
     },
     {
@@ -489,18 +498,23 @@ window.DASHBOARD_DATA = {
     },
     {
       "theme": "farmer_grievance_auto",
-      "count": 26,
+      "count": 30,
       "category": "Agriculture & Farmer Welfare"
     },
     {
       "theme": "wildlife_issue_auto",
-      "count": 14,
+      "count": 15,
       "category": "Wildlife & Forest Governance"
     },
     {
       "theme": "admin_accountability_auto",
       "count": 5,
       "category": "Administrative Accountability"
+    },
+    {
+      "theme": "waste_management_failure",
+      "count": 4,
+      "category": "Municipal Governance & Urban Infrastructure"
     },
     {
       "theme": "safety_hazard_auto",
@@ -511,84 +525,463 @@ window.DASHBOARD_DATA = {
       "theme": "examination_fraud",
       "count": 2,
       "category": "Education & Schools"
-    },
-    {
-      "theme": "waste_management_failure",
-      "count": 2,
-      "category": "Municipal Governance & Urban Infrastructure"
     }
   ],
   "records": [
     {
-      "date": "2026-12-14",
-      "district": "rajnandgaon",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "163 ने ही दी नागरिक सुजाण मंच की पहली बार संविधान गुण गौरव परीक्षा",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/163-gave-the-first-ever-constitution-gun-gaurav-examination-of-nagarik-sujan-manch-dbp-139978335.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "jashpur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "ठेकेदार की ही हाईवा नहीं सह सकी पुलिया, सड़क निर्माण की खुली पोल",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/the-contractor39s-own-truck-could-not-bear-the-culvert-the-road-construction-exposed-dbp-139978130.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "ambikapur",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "टीचर के घर चोरी, जेवर गिरवी रखकर लिया गोल्ड लोन : सरगुजा पुलिस ने दंपती को किया गिरफ्तार, गोल्डलोन कंपनी पर भी होगी कार्रवाई",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-police-arrest-couple-gold-loan-theft-ambikapur-crime-139985954.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "ambikapur",
+      "date": "2026-12-15",
+      "district": "surajpur",
       "category": "Healthcare & Public Health",
       "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "नपा अध्यक्ष पद के लिए बैकुंठपुर, शिवपुर-चरचा में चार-चार प्रत्याशी : भाजपा की बागी दीपा सिंह ने नाम लिया वापस,कांग्रेस का आरोप-उम्मीदवारों को लाखों का ऑफर",
+      "headline_hi": "अन्नप्राशन कार्यक्रम से लौटते समय पिकअप खाई में गिरी : सूरजपुर में हादसा, 6 से ज्यादा लोग घायल; जिला अस्पताल में भर्ती",
       "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/baikunthpur-shivpur-charcha-nagar-palika-election-controversy-139986952.html",
-      "fetched_at": "2026-12-14T19:52:19"
+      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-accident-pickup-van-overturn-hospital-update-139992971.html",
+      "fetched_at": "2026-12-15T23:37:40"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "district": "raigarh",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "स्कूल में बच्चों को परोसे चावल में मिले कीड़े : ABVP ने किया विरोध, DEO बोले- खाना बनाने वाला समूह बदलेगा; हेड मास्टर पर एक्शन लेंगे",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-school-mid-day-meal-worms-deo-action-latest-news-139990539.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
       "district": "ambikapur",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "कांग्रेस ने कहा-भाजपा सरकार तीन साल में फेल, गिनाईं विफलताएं : 10 हजार स्कूल बंद करने का आरोप, कहा-सरकार बनते ही पेड़ काटने का आदेश दिया",
+      "headline_hi": "सैनिक स्कूल के आशीष को हाइजीन रेटिंग प्रमाण-पत्र से सम्मानित किया",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-congress-press-conference-vishnudev-sai-parsa-kete-mine-protest-139985719.html",
-      "fetched_at": "2026-12-14T19:52:19"
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ashish-of-sainik-school-awarded-hygiene-rating-certificate-dbp-139988228.html",
+      "fetched_at": "2026-12-15T23:37:40"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "district": "baloda",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "चाकू लहराकर राहगीरों को डरा रहे थे दो युवक : भाटापारा ग्रामीण पुलिस ने गिरफ्तार किया; स्प्रिंगदार और 11 इंच लंबा चाकू मिला",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/bhatapara-rural-police-arrest-youths-illegal-knife-seized-139995520.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "baloda",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "कांग्रेस बोली-तीन साल में किसानों की परेशानी बढ़ी : धान जब्ती-महंगाई पर सरकार को घेरा; मोदी की गारंटी के वादे अधूरे होने का आरोप",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-congress-protest-modi-guarantee-failed-promises-update-139991864.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "balrampur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बिहार का मजदूर तालाब में डूबा : रामानुजगंज के एनएच-343 पर डामरीकरण का काम करता था, गोताखोरों ने शाम को शव निकाला",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/ramanujganj-nh343-labour-drowning-accident-news-139992441.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "bemetara",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बेमेतरा में किराये के मकान में मिला डॉक्टर का शव : छावनी भिलाई के रहने वाले थे; जांच में जुटी पुलिस",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-doctor-narendra-maheshwari-death-suicide-case-bhilai-139991771.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "bilaspur",
       "category": "Corruption & Financial Fraud",
       "theme": "financial_fraud_auto",
       "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "फर्जी लीज दस्तावेज से कृषि लोन लेने की कोशिश : 14.82 एकड़ जमीन का बनाया फर्जी कॉन्ट्रैक्ट; मृत व्यक्ति के दस्तखत कर बैंक में किया पेश",
+      "headline_hi": "बिलासपुर में जमीन खरीदी-बिक्री के नाम पर फर्जीवाड़ा : आधे पैसे देकर कराई रजिस्ट्री, बाकी रकम का चेक भी बाउंस; किसान से 72 लाख की ठगी",
       "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-fake-land-lease-agreement-scam-bank-loan-fraud-139981130.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-farmer-cheated-land-registry-fraud-property-dealer-139996917.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "dhamtari",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "धमतरी में रिटायर्ड शिक्षक से 6.53 लाख की ठगी : फर्जी साइबर पुलिस बनकर अश्लील वीडियो के नाम पर डराया, आरोपी MP से गिरफ्तार",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-cyber-fraud-retired-teacher-arrest-ashish-joshi-mp-139991568.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "durg-bhilai",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "उतई धान खरीदी केंद्र में अतिरिक्त तौल का आरोप : किसानों ने हर बोरी में 3-4 किलो ज्यादा धान तौलने की शिकायत की",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-utai-dhan-khridi-kendr-kisan-taul-vivad-kendr-gherao-news-139997259.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "gariyaband",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "गरियाबंद में पैरा के ढेर में मिली युवती की नग्न-लाश : हाथ-पैर बंधे थे; राजिम में पत्नी-पति के शव फंदे पर लटके मिले",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gariyaband/news/gariaband-rajim-crime-news-couple-suicide-woman-murder-case-139990478.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "jashpur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "कांग्रेस ने भाजपा पर चुनावी-वादे अधूरे छोड़ने का आरोप लगाया : ताहिर अली बोले- जशपुर में कानून-व्यवस्था खराब, विकास कार्यों में भ्रष्टाचार बढ़ा",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/jashpur-tahir-ali-congress-bjp-corruption-allegation-statement-139991901.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "kanker",
+      "category": "Wildlife & Forest Governance",
+      "theme": "wildlife_issue_auto",
+      "severity": "Low",
+      "is_civic_problem": true,
+      "headline_hi": "चारामा में घर से रसेल वाइपर का रेस्क्यू : वन विभाग ने कहा- उनके क्षेत्र में इस प्रजाति का सर्प नहीं पाया जाता",
+      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/charama-kanker-russell-viper-snake-rescue-forest-department-139996724.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "kanker",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "कांकेर के जंगल में नक्सलियों के छिपाए 22 विस्फोटक बरामद : मोरखंडी में पुलिस-BSF का सर्चिंग अभियान, सुरक्षा बलों ने मौके पर किए नष्ट",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/kanker-morkhandi-forest-naxal-dump-bsf-police-searching-operation-139993957.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "koriya",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "कांग्रेस-भाजपा अध्यक्ष प्रत्याशियों के ठिकानों पर पुलिस की दबिश : मतदाताओं को लुभाने वाली सामग्री रखने की आशंका पर जांच, दोनों जगह कुछ नहीं मिला",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/koriya/news/baikunthpur-nagar-palika-election-raid-congress-bjp-candidate-139992290.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "mahasamund",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "कांग्रेस बोली- मोदी की गारंटी के कई वादे अधूरे : कहा- कुशासन, भ्रष्टाचार और अव्यवस्था के लिए याद रहेगा कार्यकाल",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/mahasamund/news/mahasamund-congress-bjp-government-corruption-criticism-statement-139991702.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "janjgir",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "मंदिरों से घंटी,डमरू और कलश चुराने वाले दो आरोपी गिरफ्तार : चांपा पुलिस को तलाशी में मिला चोरी का सामान, वारदात में इस्तेमाल बाइक भी जब्त",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/champa-police-arrest-thieves-temple-theft-stolen-goods-seized-139992664.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raigarh",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "कोतरा रोड ओवरब्रिज के पास पुलिस की दबिश : चाय स्टॉल में नशे के इंजेक्शन का कारोबार नाबालिग थे निशाने पर; 55 इंजेक्शन जब्त",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/police-raid-near-kotra-road-overbridge-dbp-139988847.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "waste_management_failure",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "काहे का कैमरा, कैसी निगरानी... : महापुरुषों की तस्वीरों के सामने फेंक रहे कचरा और जूता",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/what-kind-of-camera-what-kind-of-surveillance-dbp-139988784.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "surajpur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सूरजपुर में पशु तस्करी की आशंका पर कार्रवाई : 2 कंटेनर से 40 भैंसें बरामद, पुलिस को देखकर ड्राइवर वाहन छोड़कर फरार",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-animal-trafficking-buffalo-seizure-police-action-139993892.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "उग्र आंदोलन का था अलर्ट, 12 हजार प्रदर्शनकारी, 1500 जवान : इंटेलिजेंस ने सरकार को भेजी थी 3 चिट्ठियां, सरेंडर नक्सलियों की मौजूदगी का इनपुट",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-assembly-protest-security-lapse-intelligence-input-139996023.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "rajnandgaon",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "टोकन नहीं मिला, शादी-इलाज के लिए धान बेच रहे हैं किसान",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/farmers-are-selling-paddy-to-pay-for-marriage-and-medical-expenses-as-they-did-not-get-tokens-dbp-139987875.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "rajnandgaon",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "100 करोड़ से लगेगा कम्प्रेस्ड बायोगैस प्लांट, किसानों की बढ़ेगी आमदनी",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/compressed-biogas-plant-to-be-set-up-with-rs-100-crore-farmers39-income-to-increase-dbp-139987868.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "rajnandgaon",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "महापौर ने भाजपा राष्ट्रीय अध्यक्ष से की मुलाकात",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/mayor-met-bjp-national-president-dbp-139987754.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "rajnandgaon",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "waste_management_failure",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "आईएचएसडीपी कॉलोनी में सफाई नहीं, गंदगी फैली",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/ihsdp-colony-is-not-clean-dirt-is-spread-dbp-139987752.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "rajnandgaon",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "खुद के शौक छोड़कर मरीजों की मदद का लिया संकल्प",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/he-gave-up-his-hobbies-and-resolved-to-help-patients-dbp-139987877.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "डूमर तालाब में फुटओवर ब्रिज की मांग पर चक्काजाम : रेलवे देगा वैकल्पिक रास्ता, स्कूली बच्चे और स्थानीय लोग सड़क पर उतरे थे",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-dumartarai-school-students-protest-footover-bridge-vikas-upadhyay-139991526.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "15 दिन पहले मिली महिला की अधजली लाश, गार्ड गिरफ्तार : आरोपी से अस्पताल में हुई पहचान, विवाद के बाद की हत्या; शव जलाकर फेंका",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/tikrapara-woman-murder-case-guard-gulab-sahu-arrested-raipur-139994693.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "विधानसभा में टीवी-कुर्सियां तोड़ीं, सीएम चैंबर पर कब्जा किया : 32% आरक्षण समेत 15 मांगों पर आदिवासी प्रदर्शनकारियों का हंगामा, कलेक्टर-एसपी, ADG हटाए गए",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-assembly-protest-cm-chamber-vandalism-raipur-collector-140000419.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "मेकाहारा में दुर्लभ हार्ट मरीज की सफल सर्जरी : ये लगातार आठवीं; हार्ट की पंपिंग क्षमता 15% बची थी, 22 साल की छात्रा को नई जिंदगी",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-ambedkar-hospital-complex-heart-surgery-success-dr-krishnakant-139995849.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "15 PHOTOS में देखिए, छत्तीसगढ़ विधानसभा में हिंसक प्रदर्शन : डंडे लेकर घुसे, CM की कुर्सी पर कब्जा, नेमप्लेट तोड़ी, दरवाजे उखाड़े, भागते दिखे मंत्री",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-assembly-protest-tribal-cm-chamber-vandalism-video-139995448.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-15",
+      "district": "raipur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "महादेव सट्टा...हर्षवर्धन न्यायिक रिमांड पर जेल भेजा गया : 15 करोड़ की डील में बिचौलिए की भूमिका का आरोप,सौरभ चंद्राकर 7 दिन की ED रिमांड पर",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/mahadev-betting-case-raipur-court-harshvardhan-saurabh-chandrakar-ed-139990646.html",
+      "fetched_at": "2026-12-15T23:37:40"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "dhamtari",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "रत्नाबांधा सड़क की सफाई जरूरी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/cleaning-of-ratnabandha-road-is-necessary-dbp-139977874.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "janjgir",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "ऑर्गेनिक फूड सप्लाई के नाम पर कारोबारी से ठगी : गोल्ड क्वाइन और मुनाफे का लालच देकर 6.03 लाख रुपए लिए,लुधियाना से आरोपी गिरफ्तार",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/janjgir-champa-organic-food-business-fraud-ludhiana-accused-arrest-139986652.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "gaurela",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "बीमा और एनपीसीआई के नाम पर शिक्षक से ठगी : मरवाही में 27.71 लाख रुपये गंवाए, पुलिस ने अज्ञात आरोपियों पर केस दर्ज किया",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/marwahi-teacher-online-fraud-case-cyber-crime-police-investigation-139987565.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "gariyaband",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "गरियाबंद में युवती की नग्न लाश मिली, हाथ-पैर बंधे थे : राजिम में प्रेग्नेंट पत्नी-पति फंदे पर लटके मिले, 4 साल पहले की थी लव मैरिज",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gariyaband/news/gariaband-rajim-crime-news-couple-death-murder-investigation-139986141.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "durg-bhilai",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "रूठों को मनाने निगम में डटे रहे रिकेश सेन-देवेंद्र यादव : बागियों को मनाया, भिलाई में 108 प्रत्याशी पीछे हटे; वार्ड-4 में भाजपा की निर्विरोध जीत",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/bhilai-risali-civic-election-candidates-withdrawal-latest-update-139986400.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "durg-bhilai",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "दुर्ग-भिलाई में 2 सड़क हादसे, बुजुर्ग की मौत, 4 घायल : अज्ञात वाहन ने स्कूटी को टक्कर मारी, कार बाइक को घसीटते हुए खंभे से टकराई",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-bhilai-road-accident-scooty-car-crash-death-news-139987536.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -622,69 +1015,57 @@ window.DASHBOARD_DATA = {
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "रत्नाबांधा सड़क की सफाई जरूरी",
+      "headline_hi": "धमतरी में रेत से भरी ट्रैक्टर-ट्रॉली पुल के नीचे पलटी : ड्राइवर दबा, आसपास के लोगों ने मशक्कत कर ड्राइवर को सुरक्षित बाहर निकाला",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/cleaning-of-ratnabandha-road-is-necessary-dbp-139977874.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-tractor-trolley-accident-kukrel-baspara-bridge-rescue-139985993.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
       "date": "2026-12-14",
-      "district": "durg-bhilai",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "दुर्ग-भिलाई में 2 सड़क हादसे, बुजुर्ग की मौत, 4 घायल : अज्ञात वाहन ने स्कूटी को टक्कर मारी, कार बाइक को घसीटते हुए खंभे से टकराई",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-bhilai-road-accident-scooty-car-crash-death-news-139987536.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "durg-bhilai",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "रूठों को मनाने निगम में डटे रहे रिकेश सेन-देवेंद्र यादव : बागियों को मनाया, भिलाई में 108 प्रत्याशी पीछे हटे; वार्ड-4 में भाजपा की निर्विरोध जीत",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/bhilai-risali-civic-election-candidates-withdrawal-latest-update-139986400.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "gariyaband",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "गरियाबंद में युवती की नग्न लाश मिली, हाथ-पैर बंधे थे : राजिम में प्रेग्नेंट पत्नी-पति फंदे पर लटके मिले, 4 साल पहले की थी लव मैरिज",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gariyaband/news/gariaband-rajim-crime-news-couple-death-murder-investigation-139986141.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "gaurela",
+      "district": "baloda",
       "category": "Corruption & Financial Fraud",
       "theme": "financial_fraud_auto",
       "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "बीमा और एनपीसीआई के नाम पर शिक्षक से ठगी : मरवाही में 27.71 लाख रुपये गंवाए, पुलिस ने अज्ञात आरोपियों पर केस दर्ज किया",
+      "headline_hi": "फर्जी लीज दस्तावेज से कृषि लोन लेने की कोशिश : 14.82 एकड़ जमीन का बनाया फर्जी कॉन्ट्रैक्ट; मृत व्यक्ति के दस्तखत कर बैंक में किया पेश",
       "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/marwahi-teacher-online-fraud-case-cyber-crime-police-investigation-139987565.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-fake-land-lease-agreement-scam-bank-loan-fraud-139981130.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
       "date": "2026-12-14",
-      "district": "janjgir",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
+      "district": "ambikapur",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "ऑर्गेनिक फूड सप्लाई के नाम पर कारोबारी से ठगी : गोल्ड क्वाइन और मुनाफे का लालच देकर 6.03 लाख रुपए लिए,लुधियाना से आरोपी गिरफ्तार",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/janjgir-champa-organic-food-business-fraud-ludhiana-accused-arrest-139986652.html",
+      "headline_hi": "नपा अध्यक्ष पद के लिए बैकुंठपुर, शिवपुर-चरचा में चार-चार प्रत्याशी : भाजपा की बागी दीपा सिंह ने नाम लिया वापस,कांग्रेस का आरोप-उम्मीदवारों को लाखों का ऑफर",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/baikunthpur-shivpur-charcha-nagar-palika-election-controversy-139986952.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "ambikapur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "टीचर के घर चोरी, जेवर गिरवी रखकर लिया गोल्ड लोन : सरगुजा पुलिस ने दंपती को किया गिरफ्तार, गोल्डलोन कंपनी पर भी होगी कार्रवाई",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-police-arrest-couple-gold-loan-theft-ambikapur-crime-139985954.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "jashpur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "ठेकेदार की ही हाईवा नहीं सह सकी पुलिया, सड़क निर्माण की खुली पोल",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/the-contractor39s-own-truck-could-not-bear-the-culvert-the-road-construction-exposed-dbp-139978130.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -701,14 +1082,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-14",
-      "district": "dhamtari",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "district": "ambikapur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "धमतरी में रेत से भरी ट्रैक्टर-ट्रॉली पुल के नीचे पलटी : ड्राइवर दबा, आसपास के लोगों ने मशक्कत कर ड्राइवर को सुरक्षित बाहर निकाला",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-tractor-trolley-accident-kukrel-baspara-bridge-rescue-139985993.html",
+      "headline_hi": "कांग्रेस ने कहा-भाजपा सरकार तीन साल में फेल, गिनाईं विफलताएं : 10 हजार स्कूल बंद करने का आरोप, कहा-सरकार बनते ही पेड़ काटने का आदेश दिया",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-congress-press-conference-vishnudev-sai-parsa-kete-mine-protest-139985719.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -726,13 +1107,37 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-14",
       "district": "raipur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "कोडिन तस्करों ने पुलिस को गुमराह करने बदला रूट : 420 की जगह 1,750 किमी सफर कराया; रायपुर में 19,770 बोतल सिरप से भरे कंटेनर जब्त",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-codeine-syrup-smuggling-racket-police-bust-cctv-footage-139983150.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "rajnandgaon",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें : नर्सिंग स्टाफ की लाश, महिला डॉक्टर से रेप, भाजपा संगठन की बैठक, विधानसभा में नकली पनीर का मुद्दा",
+      "headline_hi": "163 ने ही दी नागरिक सुजाण मंच की पहली बार संविधान गुण गौरव परीक्षा",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-news-bulletin-nursing-staff-death-doctor-rape-assembly-139985947.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/163-gave-the-first-ever-constitution-gun-gaurav-examination-of-nagarik-sujan-manch-dbp-139978335.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "rajnandgaon",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "अतिक्रमण के मामले में सुनवाई 17 को की जाएगी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-hearing-in-the-encroachment-case-will-be-held-on-17th-dbp-139978143.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -749,14 +1154,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-14",
-      "district": "rajnandgaon",
+      "district": "raipur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "अतिक्रमण के मामले में सुनवाई 17 को की जाएगी",
+      "headline_hi": "पुलिस कमिश्नर ने कहा-चालान नहीं, ट्रैफिक रोकने के उपाय करें : रायपुर की यातायात व्यवस्था का लिया जायजा, रोड इंजीनियरिंग सुधारने के निर्देश दिए",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-hearing-in-the-encroachment-case-will-be-held-on-17th-dbp-139978143.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-police-commissioner-ramgopal-garg-traffic-management-visit-139985575.html",
+      "fetched_at": "2026-12-14T19:52:19"
+    },
+    {
+      "date": "2026-12-14",
+      "district": "raipur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "आदिवासियों के 15 सूत्रीय मांगों के समर्थन में उतरी AAP : 32% आरक्षण बहाली की मांग, 15 दिसंबर के विधानसभा घेराव को दिया समर्थन",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-aap-support-adivasi-vidhansabha-gherao-protest-139987379.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -774,37 +1191,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-14",
       "district": "raipur",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "आदिवासियों के 15 सूत्रीय मांगों के समर्थन में उतरी AAP : 32% आरक्षण बहाली की मांग, 15 दिसंबर के विधानसभा घेराव को दिया समर्थन",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-aap-support-adivasi-vidhansabha-gherao-protest-139987379.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "raipur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "कोडिन तस्करों ने पुलिस को गुमराह करने बदला रूट : 420 की जगह 1,750 किमी सफर कराया; रायपुर में 19,770 बोतल सिरप से भरे कंटेनर जब्त",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-codeine-syrup-smuggling-racket-police-bust-cctv-footage-139983150.html",
-      "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-14",
-      "district": "raipur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "पुलिस कमिश्नर ने कहा-चालान नहीं, ट्रैफिक रोकने के उपाय करें : रायपुर की यातायात व्यवस्था का लिया जायजा, रोड इंजीनियरिंग सुधारने के निर्देश दिए",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-police-commissioner-ramgopal-garg-traffic-management-visit-139985575.html",
+      "headline_hi": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें : नर्सिंग स्टाफ की लाश, महिला डॉक्टर से रेप, भाजपा संगठन की बैठक, विधानसभा में नकली पनीर का मुद्दा",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-news-bulletin-nursing-staff-death-doctor-rape-assembly-139985947.html",
       "fetched_at": "2026-12-14T19:52:19"
     },
     {
@@ -866,18 +1259,6 @@ window.DASHBOARD_DATA = {
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-woman-suicide-civil-line-dingapur-marriage-dispute-investigation-139982163.html",
       "fetched_at": "2026-12-14T19:52:19"
-    },
-    {
-      "date": "2026-12-13",
-      "district": "durg-bhilai",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "ऑटो-ई-रिक्शा में सफर से पहले स्कैन करें QR कोड : दुर्ग यातायात पुलिस ने 550 वाहनों में लगाए क्यूआर कोड,चालक का नाम,पता और लाइसेंस नंबर दिखेगा",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-bhilai-auto-e-rickshaw-qr-code-safety-traffic-police-drive-139976965.html",
-      "fetched_at": "2026-12-13T18:12:04"
     },
     {
       "date": "2026-12-13",
@@ -1002,6 +1383,18 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-13",
       "district": "balod",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "सरकारी नौकरी के नाम पर 25.50 लाख रुपए ठगे : बालोद में रायपुर का आरोपी गिरफ्तार; कृषि विभाग-जिला अस्पताल में नौकरी दिलाने का दिया झांसा",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/balod-job-fraud-arrest-yogendra-dewangan-raipur-case-139975798.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
+      "district": "balod",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
@@ -1049,6 +1442,18 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
+      "district": "janjgir",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "अवैध शराब बिक्री को लेकर विवाद,युवक पर चाकू से हमला : पहले गाली-गलौज और मारपीट, फिर किया वार; नैला पुलिस ने आरोपी को पकड़ा",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/janjgir-champa-naila-youth-attacked-knife-dispute-illegal-liquor-139976403.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
       "district": "ambikapur",
       "category": "Wildlife & Forest Governance",
       "theme": "wildlife_issue_auto",
@@ -1073,18 +1478,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
-      "district": "janjgir",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "अवैध शराब बिक्री को लेकर विवाद,युवक पर चाकू से हमला : पहले गाली-गलौज और मारपीट, फिर किया वार; नैला पुलिस ने आरोपी को पकड़ा",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/janjgir-champa-naila-youth-attacked-knife-dispute-illegal-liquor-139976403.html",
-      "fetched_at": "2026-12-13T18:12:04"
-    },
-    {
-      "date": "2026-12-13",
       "district": "gaurela",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -1097,14 +1490,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
-      "district": "balod",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
+      "district": "durg-bhilai",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सरकारी नौकरी के नाम पर 25.50 लाख रुपए ठगे : बालोद में रायपुर का आरोपी गिरफ्तार; कृषि विभाग-जिला अस्पताल में नौकरी दिलाने का दिया झांसा",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/balod-job-fraud-arrest-yogendra-dewangan-raipur-case-139975798.html",
+      "headline_hi": "ऑटो-ई-रिक्शा में सफर से पहले स्कैन करें QR कोड : दुर्ग यातायात पुलिस ने 550 वाहनों में लगाए क्यूआर कोड,चालक का नाम,पता और लाइसेंस नंबर दिखेगा",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-bhilai-auto-e-rickshaw-qr-code-safety-traffic-police-drive-139976965.html",
       "fetched_at": "2026-12-13T18:12:04"
     },
     {
@@ -1146,6 +1539,18 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-13",
       "district": "rajnandgaon",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "अग्रसेन चौक का होगा कायाकल्प महापौर बोले- नई पहचान मिलेगी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/agrasen-chowk-will-be-rejuvenated-the-mayor-said-it-will-get-a-new-identity-dbp-139969648.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
+      "district": "rajnandgaon",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
       "severity": "Medium",
@@ -1181,18 +1586,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
-      "district": "raipur",
-      "category": "Wildlife & Forest Governance",
-      "theme": "wildlife_issue_auto",
-      "severity": "Low",
-      "is_civic_problem": true,
-      "headline_hi": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें : दहेज में नहीं मिली कार, दूल्हे ने तोड़ी शादी, जिन्ना को नमन करने पर बवाल, पार्सल में गांजा, हाथी पहुंचा बाजार",
-      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-news-bulletin-groom-marriage-jinnah-ganja-supply-video-139976485.html",
-      "fetched_at": "2026-12-13T18:12:04"
-    },
-    {
-      "date": "2026-12-13",
       "district": "raigarh",
       "category": "Wildlife & Forest Governance",
       "theme": "wildlife_issue_auto",
@@ -1217,14 +1610,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
-      "district": "rajnandgaon",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
+      "district": "raipur",
+      "category": "Wildlife & Forest Governance",
+      "theme": "wildlife_issue_auto",
+      "severity": "Low",
       "is_civic_problem": true,
-      "headline_hi": "अग्रसेन चौक का होगा कायाकल्प महापौर बोले- नई पहचान मिलेगी",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/agrasen-chowk-will-be-rejuvenated-the-mayor-said-it-will-get-a-new-identity-dbp-139969648.html",
+      "headline_hi": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें : दहेज में नहीं मिली कार, दूल्हे ने तोड़ी शादी, जिन्ना को नमन करने पर बवाल, पार्सल में गांजा, हाथी पहुंचा बाजार",
+      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-news-bulletin-groom-marriage-jinnah-ganja-supply-video-139976485.html",
       "fetched_at": "2026-12-13T18:12:04"
     },
     {
@@ -1242,6 +1635,18 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-13",
       "district": "korba",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "चैतुरगढ़-मार्ग पर अज्ञात व्यक्ति का शव फंदे पर लटका मिला : पुलिस पहचान में जुटी, 35 वर्ष है मृतक की उम्र, गांवों में मुनादी कराई",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-chaiturgarh-road-unidentified-body-found-hanging-police-probe-139976457.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
+      "district": "korba",
       "category": "Healthcare & Public Health",
       "theme": "health_facility_issue_auto",
       "severity": "Medium",
@@ -1253,14 +1658,38 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-13",
-      "district": "korba",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "waste_management_failure",
+      "district": "kondagaon",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "क्लास 5th के बच्चों से झाड़ू लगवाई, बर्तन धुलवाए : रसोइया छात्रा से बोली- मैं जा रही हूं, बर्तन धो देना, टीचर बैंक गए हुए थे",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-school-viral-video-students-cleaning-teachers-notice-139975079.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
+      "district": "kondagaon",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
       "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "देवपहरी-केसला में सफाई में मिलीं 2,000 शराब की खाली बोतलें : वन विभाग और नोवा नेचर ने चलाया अभियान, प्लास्टिक कचरा मिलने पर जताई नाराजगी",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-devpahari-kesla-cleanliness-drive-plastic-waste-liquor-bottles-139975031.html",
+      "headline_hi": "आरक्षक की नौकरी का झांसा देकर चार युवकों से ठगी : दो आरोपियों ने 4.10 लाख रुपए वसूले; पुलिस ने गिरफ्तार कर जेल भेजा",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-job-fraud-arrest-police-constable-recruitment-scam-139975985.html",
+      "fetched_at": "2026-12-13T18:12:04"
+    },
+    {
+      "date": "2026-12-13",
+      "district": "kabirdham",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "कबीरधाम में साइबर ठगी की रकम लेने वाला खाताधारक गिरफ्तार : आरोपी और उसकी पत्नी के खातों पर 9 राज्यों से 13 शिकायतें दर्ज",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/kabirdham-cyber-fraud-mule-bank-account-arrest-gulabchand-patel-139974078.html",
       "fetched_at": "2026-12-13T18:12:04"
     },
     {
@@ -1279,48 +1708,12 @@ window.DASHBOARD_DATA = {
       "date": "2026-12-13",
       "district": "korba",
       "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
+      "theme": "waste_management_failure",
+      "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "चैतुरगढ़-मार्ग पर अज्ञात व्यक्ति का शव फंदे पर लटका मिला : पुलिस पहचान में जुटी, 35 वर्ष है मृतक की उम्र, गांवों में मुनादी कराई",
+      "headline_hi": "देवपहरी-केसला में सफाई में मिलीं 2,000 शराब की खाली बोतलें : वन विभाग और नोवा नेचर ने चलाया अभियान, प्लास्टिक कचरा मिलने पर जताई नाराजगी",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-chaiturgarh-road-unidentified-body-found-hanging-police-probe-139976457.html",
-      "fetched_at": "2026-12-13T18:12:04"
-    },
-    {
-      "date": "2026-12-13",
-      "district": "kondagaon",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "आरक्षक की नौकरी का झांसा देकर चार युवकों से ठगी : दो आरोपियों ने 4.10 लाख रुपए वसूले; पुलिस ने गिरफ्तार कर जेल भेजा",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-job-fraud-arrest-police-constable-recruitment-scam-139975985.html",
-      "fetched_at": "2026-12-13T18:12:04"
-    },
-    {
-      "date": "2026-12-13",
-      "district": "kondagaon",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "क्लास 5th के बच्चों से झाड़ू लगवाई, बर्तन धुलवाए : रसोइया छात्रा से बोली- मैं जा रही हूं, बर्तन धो देना, टीचर बैंक गए हुए थे",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-school-viral-video-students-cleaning-teachers-notice-139975079.html",
-      "fetched_at": "2026-12-13T18:12:04"
-    },
-    {
-      "date": "2026-12-13",
-      "district": "kabirdham",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "कबीरधाम में साइबर ठगी की रकम लेने वाला खाताधारक गिरफ्तार : आरोपी और उसकी पत्नी के खातों पर 9 राज्यों से 13 शिकायतें दर्ज",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/kabirdham-cyber-fraud-mule-bank-account-arrest-gulabchand-patel-139974078.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-devpahari-kesla-cleanliness-drive-plastic-waste-liquor-bottles-139975031.html",
       "fetched_at": "2026-12-13T18:12:04"
     },
     {
@@ -1330,9 +1723,9 @@ window.DASHBOARD_DATA = {
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "मूलभूत सुविधाओं की मांग को लेकर कांग्रेस ने नगर निगम का किया घेराव",
+      "headline_hi": "सोनहत-कछाड़ी सड़क की जांच शुरू",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/congress-laid-siege-to-the-municipal-corporation-demanding-basic-amenities-dbp-139958715.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/investigation-of-sonhat-kachari-road-begins-dbp-139958713.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1422,25 +1815,25 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-12",
       "district": "ambikapur",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "मरीज को अस्पताल ले जा रही बोलेरो का ब्रेक फेल, पेड़ से टकराई; दो किशोरों की गई जान",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/brakes-of-a-bolero-car-carrying-a-patient-to-the-hospital-failed-and-it-collided-with-a-tree-killing-two-teenagers-dbp-139958701.html",
-      "fetched_at": "2026-12-12T18:44:41"
-    },
-    {
-      "date": "2026-12-12",
-      "district": "ambikapur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सोनहत-कछाड़ी सड़क की जांच शुरू",
+      "headline_hi": "मूलभूत सुविधाओं की मांग को लेकर कांग्रेस ने नगर निगम का किया घेराव",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/investigation-of-sonhat-kachari-road-begins-dbp-139958713.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/congress-laid-siege-to-the-municipal-corporation-demanding-basic-amenities-dbp-139958715.html",
+      "fetched_at": "2026-12-12T18:44:41"
+    },
+    {
+      "date": "2026-12-12",
+      "district": "dhamtari",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "रायपुर से कुरुद लाई गईं नशीली दवाइयां जब्त : दो आरोपी गिरफ्तार, 728 कैप्सूल, 179 टैबलेट, बाइक समेत 4.13 लाख रुपए का माल जब्त",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-kurud-police-arrest-drug-peddlers-seize-contraband-139967015.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1470,13 +1863,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-12",
       "district": "ambikapur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सरगुजा में भाजयुमो ने पुलिस बेरिकेडिंग तोड़कर घेरा कांग्रेस कार्यालय : राहुल गांधी और राजेंद्र पाल का पुतला फूंका, जिन्ना के महिमामंडन का आरोप",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/sarguja-bjym-protest-rahul-gandhi-rajendra-pal-jinnah-controversy-139968230.html",
+      "headline_hi": "मरीज को अस्पताल ले जा रही बोलेरो का ब्रेक फेल, पेड़ से टकराई; दो किशोरों की गई जान",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/brakes-of-a-bolero-car-carrying-a-patient-to-the-hospital-failed-and-it-collided-with-a-tree-killing-two-teenagers-dbp-139958701.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1529,14 +1922,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-12",
-      "district": "dhamtari",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
+      "district": "ambikapur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "रायपुर से कुरुद लाई गईं नशीली दवाइयां जब्त : दो आरोपी गिरफ्तार, 728 कैप्सूल, 179 टैबलेट, बाइक समेत 4.13 लाख रुपए का माल जब्त",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-kurud-police-arrest-drug-peddlers-seize-contraband-139967015.html",
+      "headline_hi": "सरगुजा में भाजयुमो ने पुलिस बेरिकेडिंग तोड़कर घेरा कांग्रेस कार्यालय : राहुल गांधी और राजेंद्र पाल का पुतला फूंका, जिन्ना के महिमामंडन का आरोप",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/sarguja-bjym-protest-rahul-gandhi-rajendra-pal-jinnah-controversy-139968230.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1553,18 +1946,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-12",
-      "district": "gaurela",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "फांट पानी स्कूल में शिक्षक कई दिन से नदारद : बच्चों और ग्रामीणों का आरोप, परोसी जा रही कीड़े वाली दाल",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/marwahi-school-mid-day-meal-controversy-fant-pani-kids-food-complaint-139965601.html",
-      "fetched_at": "2026-12-12T18:44:41"
-    },
-    {
-      "date": "2026-12-12",
       "district": "dhamtari",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -1577,30 +1958,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-12",
-      "district": "mungeli",
-      "category": "Wildlife & Forest Governance",
-      "theme": "wildlife_issue_auto",
-      "severity": "Low",
-      "is_civic_problem": true,
-      "headline_hi": "बाघिन झुमरी तीन शावकों के साथ ट्रैप कैमरे में दिखी : अचानकमार टाइगर रिजर्व में अब 23 बाघ, इनमें 10 झुमरी के परिवार के",
-      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/mungeli/news/achanakkmar-tiger-reserve-tigress-jhumri-cubs-cctv-footage-update-139964866.html",
-      "fetched_at": "2026-12-12T18:44:41"
-    },
-    {
-      "date": "2026-12-12",
-      "district": "gaurela",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "जिले के अलग-अलग इलाकों से 4 लोग लापता : परिजनों ने बहला-फुसलाकर ले जाने की आशंका जताई, पुलिस ने केस दर्ज कर तलाश शुरू की",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/gaurela-pendra-marwahi-four-people-missing-police-case-investigation-139964544.html",
-      "fetched_at": "2026-12-12T18:44:41"
-    },
-    {
-      "date": "2026-12-12",
       "district": "raipur",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
@@ -1609,6 +1966,42 @@ window.DASHBOARD_DATA = {
       "headline_hi": "AIIMS रायपुर में कर्मचारियों की शिकायतों पर ABVP का प्रदर्शन : नौकरी से निकालने की धमकी पर 7 दिन के भीतर कार्रवाई की मांग",
       "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/aiims-raipur-abvp-protest-staff-harassment-demands-action-139968577.html",
+      "fetched_at": "2026-12-12T18:44:41"
+    },
+    {
+      "date": "2026-12-12",
+      "district": "korba",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सीतामढ़ी में 200 परिवारों को अतिक्रमण हटाने का नोटिस : जल संसाधन विभाग की जमीन से हटेगा कब्जा, 3 दिन में मकान-दुकान हटाने का निर्देश",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-sitamadhi-water-resources-department-land-encroachment-notice-139964871.html",
+      "fetched_at": "2026-12-12T18:44:41"
+    },
+    {
+      "date": "2026-12-12",
+      "district": "gaurela",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "फांट पानी स्कूल में शिक्षक कई दिन से नदारद : बच्चों और ग्रामीणों का आरोप, परोसी जा रही कीड़े वाली दाल",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/marwahi-school-mid-day-meal-controversy-fant-pani-kids-food-complaint-139965601.html",
+      "fetched_at": "2026-12-12T18:44:41"
+    },
+    {
+      "date": "2026-12-12",
+      "district": "sukma",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "drainage_failure",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "सुकमा में सर्चिंग के दौरान मिला जमीन में दबा IED : बम निरोधक दस्ते ने किया नष्ट,कासाराम नाला के पास पुलिस और CRPF ने चलाया अभियान",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/sukma/news/sukma-kasaram-nala-ied-crpf-police-operation-destroy-139964489.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1654,9 +2047,21 @@ window.DASHBOARD_DATA = {
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "छोटे ने कुल्हाड़ी से हमला कर बड़े भाई को मार-डाला : शराब पीने की बात पर विवाद; पुलिस ने आरोपी को गिरफ्तार कर जेल भेजा",
+      "headline_hi": "रायगढ़ में शराब के विवाद में बड़े भाई की हत्या : शराब लेकर घर पहुंचा भाई, छोटे ने कर दी हत्या; पुलिस ने आरोपी को पकड़ा",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-brother-murder-case-arrest-police-kaapu-tanpur-jalangri-139964102.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-kapu-brother-murder-case-alcohol-dispute-crime-update-139968388.html",
+      "fetched_at": "2026-12-12T18:44:41"
+    },
+    {
+      "date": "2026-12-12",
+      "district": "mungeli",
+      "category": "Wildlife & Forest Governance",
+      "theme": "wildlife_issue_auto",
+      "severity": "Low",
+      "is_civic_problem": true,
+      "headline_hi": "बाघिन झुमरी तीन शावकों के साथ ट्रैप कैमरे में दिखी : अचानकमार टाइगर रिजर्व में अब 23 बाघ, इनमें 10 झुमरी के परिवार के",
+      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/mungeli/news/achanakkmar-tiger-reserve-tigress-jhumri-cubs-cctv-footage-update-139964866.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1666,33 +2071,21 @@ window.DASHBOARD_DATA = {
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "रायगढ़ में शराब के विवाद में बड़े भाई की हत्या : शराब लेकर घर पहुंचा भाई, छोटे ने कर दी हत्या; पुलिस ने आरोपी को पकड़ा",
+      "headline_hi": "छोटे ने कुल्हाड़ी से हमला कर बड़े भाई को मार-डाला : शराब पीने की बात पर विवाद; पुलिस ने आरोपी को गिरफ्तार कर जेल भेजा",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-kapu-brother-murder-case-alcohol-dispute-crime-update-139968388.html",
-      "fetched_at": "2026-12-12T18:44:41"
-    },
-    {
-      "date": "2026-12-12",
-      "district": "sukma",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "drainage_failure",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "सुकमा में सर्चिंग के दौरान मिला जमीन में दबा IED : बम निरोधक दस्ते ने किया नष्ट,कासाराम नाला के पास पुलिस और CRPF ने चलाया अभियान",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/sukma/news/sukma-kasaram-nala-ied-crpf-police-operation-destroy-139964489.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-brother-murder-case-arrest-police-kaapu-tanpur-jalangri-139964102.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
       "date": "2026-12-12",
       "district": "korba",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सीतामढ़ी में 200 परिवारों को अतिक्रमण हटाने का नोटिस : जल संसाधन विभाग की जमीन से हटेगा कब्जा, 3 दिन में मकान-दुकान हटाने का निर्देश",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-sitamadhi-water-resources-department-land-encroachment-notice-139964871.html",
+      "headline_hi": "कोरबा में व्यवसायी ने घर में फांसी लगाई : पत्नी खाना खाने बुलाने गई तो कमरे में लटका मिला, अस्पताल में मृत घोषित",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-businessman-suicide-ram-sagar-para-death-case-139965407.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1757,14 +2150,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-12",
-      "district": "korba",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
+      "district": "gaurela",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "कोरबा में व्यवसायी ने घर में फांसी लगाई : पत्नी खाना खाने बुलाने गई तो कमरे में लटका मिला, अस्पताल में मृत घोषित",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-businessman-suicide-ram-sagar-para-death-case-139965407.html",
+      "headline_hi": "जिले के अलग-अलग इलाकों से 4 लोग लापता : परिजनों ने बहला-फुसलाकर ले जाने की आशंका जताई, पुलिस ने केस दर्ज कर तलाश शुरू की",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/gaurela-pendra-marwahi-four-people-missing-police-case-investigation-139964544.html",
       "fetched_at": "2026-12-12T18:44:41"
     },
     {
@@ -1853,14 +2246,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "balod",
+      "district": "ambikapur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सड़क की मोटाई को जांचने के लिए कलेक्टर ने मौके पर कराई खुदाई",
+      "headline_hi": "अंबिकापुर के 288 बड़े बकायादारों पर 3.20 करोड़ कर बकाया : निगम ने वसूली अभियान चलाया; टैक्स नहीं देने पर संपत्ति कुर्क और भवन सील होंगे",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/the-collector-got-the-road-dug-up-to-check-its-thickness-dbp-139949947.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-municipal-corporation-tax-recovery-drive-sealing-action-139953020.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -1901,6 +2294,18 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
+      "district": "balod",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सड़क की मोटाई को जांचने के लिए कलेक्टर ने मौके पर कराई खुदाई",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/the-collector-got-the-road-dug-up-to-check-its-thickness-dbp-139949947.html",
+      "fetched_at": "2026-12-11T19:58:07"
+    },
+    {
+      "date": "2026-12-11",
       "district": "ambikapur",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
@@ -1909,18 +2314,6 @@ window.DASHBOARD_DATA = {
       "headline_hi": "कोड़ाकूपारा के दो स्कूलों में चेचक, 6 छात्र संक्रमित",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/smallpox-outbreak-in-two-schools-in-kodakupara-6-students-infected-dbp-139950247.html",
-      "fetched_at": "2026-12-11T19:58:07"
-    },
-    {
-      "date": "2026-12-11",
-      "district": "ambikapur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "अंबिकापुर के 288 बड़े बकायादारों पर 3.20 करोड़ कर बकाया : निगम ने वसूली अभियान चलाया; टैक्स नहीं देने पर संपत्ति कुर्क और भवन सील होंगे",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-municipal-corporation-tax-recovery-drive-sealing-action-139953020.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -1961,14 +2354,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "raipur",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
+      "district": "korba",
+      "category": "Wildlife & Forest Governance",
+      "theme": "wildlife_issue_auto",
+      "severity": "Low",
       "is_civic_problem": true,
-      "headline_hi": "विभागीय TET परीक्षा 29 से 31 दिसंबर तक होगी : 60 हजार शिक्षक CBT मोड में एग्जाम देंगे, टीचर्स एसोसिएशन बोला- OMR शीट से लें एग्जाम",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-teachers-tet-exam-cbt-mode-controversy-update-139957925.html",
+      "headline_hi": "कटघोरा वन मंडल में आधी रात घर में घुसा हाथी : जान बचाने धान की कोठी में छिपीं मां-बेटी, दीवार, छत, राशन, घरेलू सामान को नुकसान",
+      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/katghora-elephant-attack-korba-pachra-villagers-house-damage-139958017.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -1997,14 +2390,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "rajnandgaon",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
+      "district": "surajpur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "डॉक्टरों और सुरक्षाकर्मियों ने किया रक्तदान, 10 दिन में जुटीं 170 यूनिट",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/doctors-and-security-personnel-donated-blood-collecting-170-units-in-10-days-dbp-139948947.html",
+      "headline_hi": "प्रतापपुर के दो स्कूलों में चेचक के 6 मामले मिले : कोड़ाकूपारा प्राथमिक शाला के 5 और मानी पूर्व माध्यमिक शाला का एक छात्र संक्रमित",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-pratappur-schools-chicken-pox-outbreak-students-isolated-139951955.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -2033,14 +2426,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "korba",
-      "category": "Wildlife & Forest Governance",
-      "theme": "wildlife_issue_auto",
-      "severity": "Low",
+      "district": "raipur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "कटघोरा वन मंडल में आधी रात घर में घुसा हाथी : जान बचाने धान की कोठी में छिपीं मां-बेटी, दीवार, छत, राशन, घरेलू सामान को नुकसान",
-      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/katghora-elephant-attack-korba-pachra-villagers-house-damage-139958017.html",
+      "headline_hi": "विभागीय TET परीक्षा 29 से 31 दिसंबर तक होगी : 60 हजार शिक्षक CBT मोड में एग्जाम देंगे, टीचर्स एसोसिएशन बोला- OMR शीट से लें एग्जाम",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-teachers-tet-exam-cbt-mode-controversy-update-139957925.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -2069,14 +2462,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "surajpur",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
+      "district": "rajnandgaon",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "प्रतापपुर के दो स्कूलों में चेचक के 6 मामले मिले : कोड़ाकूपारा प्राथमिक शाला के 5 और मानी पूर्व माध्यमिक शाला का एक छात्र संक्रमित",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-pratappur-schools-chicken-pox-outbreak-students-isolated-139951955.html",
+      "headline_hi": "डॉक्टरों और सुरक्षाकर्मियों ने किया रक्तदान, 10 दिन में जुटीं 170 यूनिट",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/doctors-and-security-personnel-donated-blood-collecting-170-units-in-10-days-dbp-139948947.html",
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
@@ -2129,18 +2522,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-11",
-      "district": "korba",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "कोरबा DMF शाखा पर भ्रष्टाचार और मनमानी के आरोप : चुनिंदा ठेकेदारों को जानकारी देने की शिकायत, जिला पंचायत सदस्य ने निष्पक्ष जांच की मांग की",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-dmf-scam-complaint-savitri-ajay-kanwar-corruption-allegations-139953912.html",
-      "fetched_at": "2026-12-11T19:58:07"
-    },
-    {
-      "date": "2026-12-11",
       "district": "raigarh",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -2152,15 +2533,27 @@ window.DASHBOARD_DATA = {
       "fetched_at": "2026-12-11T19:58:07"
     },
     {
-      "date": "2026-12-10",
-      "district": "bilaspur",
+      "date": "2026-12-11",
+      "district": "korba",
       "category": "Corruption & Financial Fraud",
       "theme": "financial_fraud_auto",
       "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "वन-विभाग में ठेका दिलाने के नाम पर 9.75 लाख ठगे : बड़े अफसरों से पहचान का दावा, टेंडर दिलाने लिए कैश; वापस मांगने पर दी धमकी",
+      "headline_hi": "कोरबा DMF शाखा पर भ्रष्टाचार और मनमानी के आरोप : चुनिंदा ठेकेदारों को जानकारी देने की शिकायत, जिला पंचायत सदस्य ने निष्पक्ष जांच की मांग की",
       "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-contractor-cheated-forest-department-tender-fraud-case-139946848.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-dmf-scam-complaint-savitri-ajay-kanwar-corruption-allegations-139953912.html",
+      "fetched_at": "2026-12-11T19:58:07"
+    },
+    {
+      "date": "2026-12-10",
+      "district": "dhamtari",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "देवांगन समाज ने SDM कार्यालय का घेराव किया : भटगांव में भवन निर्माण रोकने का आरोप,कोर्ट के आदेश की अवहेलना करने वालों पर कार्रवाई की मांग",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/bhatgaon-dhamtari-devangan-samaj-sdm-office-bhavan-nirman-protest-139947523.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2173,6 +2566,18 @@ window.DASHBOARD_DATA = {
       "headline_hi": "नरहरपुर में भाजपा-कांग्रेस के प्रत्याशियों ने नामांकन किया दाखिल : दोनों दलों ने रैली निकाली, कांग्रेस उम्मीदवार ने लगाया अपहरण का आरोप; BJP ने उठाए सवाल",
       "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/narharpur-panchayat-election-nomination-controversy-mukesh-mandavi-139946604.html",
+      "fetched_at": "2026-12-10T18:43:18"
+    },
+    {
+      "date": "2026-12-10",
+      "district": "jashpur",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "हाइवा की टक्कर से कृषि विस्तार अधिकारी की मौत : तपकरा में हुआ हादसा, कुनकुरी अस्पताल में इलाज के दौरान दम तोड़ा, ड्राइवर फरार",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/tapkara-jashpur-road-accident-agricultural-officer-death-driver-absconding-139946160.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2225,30 +2630,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
-      "district": "dhamtari",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "देवांगन समाज ने SDM कार्यालय का घेराव किया : भटगांव में भवन निर्माण रोकने का आरोप,कोर्ट के आदेश की अवहेलना करने वालों पर कार्रवाई की मांग",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/bhatgaon-dhamtari-devangan-samaj-sdm-office-bhavan-nirman-protest-139947523.html",
-      "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-10",
-      "district": "bemetara",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "स्कूल के रास्ते के विवाद के बाद सड़क पर चक्काजाम : केहका चौक पर साजा-बिरनपुर मार्ग 3 घंटे बंद रहा, चक्काजाम करने वालों पर FIR",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-kehka-saja-road-blockade-controversy-fir-keshav-patel-139948019.html",
-      "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-10",
       "district": "bijapur",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
@@ -2261,6 +2642,18 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
+      "district": "bilaspur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "वन-विभाग में ठेका दिलाने के नाम पर 9.75 लाख ठगे : बड़े अफसरों से पहचान का दावा, टेंडर दिलाने लिए कैश; वापस मांगने पर दी धमकी",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-contractor-cheated-forest-department-tender-fraud-case-139946848.html",
+      "fetched_at": "2026-12-10T18:43:18"
+    },
+    {
+      "date": "2026-12-10",
       "district": "bemetara",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -2269,6 +2662,18 @@ window.DASHBOARD_DATA = {
       "headline_hi": "बेमेतरा में 68 पौवा अंग्रेजी शराब के साथ आरोपी गिरफ्तार : चंदनू पुलिस, साइबर सेल ने 8,160 रुपए की शराब जब्त की,आबकारी एक्ट में केस दर्ज",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-police-cyber-cell-raid-illegal-liquor-arrest-channu-139943376.html",
+      "fetched_at": "2026-12-10T18:43:18"
+    },
+    {
+      "date": "2026-12-10",
+      "district": "bemetara",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "स्कूल के रास्ते के विवाद के बाद सड़क पर चक्काजाम : केहका चौक पर साजा-बिरनपुर मार्ग 3 घंटे बंद रहा, चक्काजाम करने वालों पर FIR",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-kehka-saja-road-blockade-controversy-fir-keshav-patel-139948019.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2297,18 +2702,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
-      "district": "ambikapur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "खुले में कचरा फेंकने वालों पर निगम की कार्रवाई : रोज सुबह सड़कों पर उतर रही टीम, अब तक 100 लोगों से 50 हजार जुर्माना वसूला",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-municipal-corporation-fine-open-garbage-dumping-drive-139944776.html",
-      "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-10",
       "district": "korba",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -2317,6 +2710,18 @@ window.DASHBOARD_DATA = {
       "headline_hi": "युवती की AI से बनाई न्यूड फोटो व्हाट्सएप-ग्रुप में भेजी : कोरबी पुलिस ने आरोपी को एमसीबी में नानी के घर से पकड़ा, कोर्ट ने जेल भेजा",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-ai-nude-photo-whatsapp-group-arrest-mcb-police-139945260.html",
+      "fetched_at": "2026-12-10T18:43:18"
+    },
+    {
+      "date": "2026-12-10",
+      "district": "ambikapur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "खुले में कचरा फेंकने वालों पर निगम की कार्रवाई : रोज सुबह सड़कों पर उतर रही टीम, अब तक 100 लोगों से 50 हजार जुर्माना वसूला",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-municipal-corporation-fine-open-garbage-dumping-drive-139944776.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2333,14 +2738,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
-      "district": "jashpur",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
+      "district": "raipur",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "हाइवा की टक्कर से कृषि विस्तार अधिकारी की मौत : तपकरा में हुआ हादसा, कुनकुरी अस्पताल में इलाज के दौरान दम तोड़ा, ड्राइवर फरार",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/tapkara-jashpur-road-accident-agricultural-officer-death-driver-absconding-139946160.html",
+      "headline_hi": "निर्देश को 13 दिन गुजरे... : अफसर विधानसभा में व्यस्त रायपुर समेत 937 प्लांटों के पानी की जांच तक नहीं",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/13-days-have-passed-since-the-directive-dbp-139940683.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2358,13 +2763,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-10",
       "district": "rajnandgaon",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "ममता नगर बनेगी नाली, पाइपलाइन जुड़ते ही घरों तक पहुंचेगा पर्याप्त पानी",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/mamta-nagar-will-become-a-drain-as-soon-as-the-pipeline-is-connected-sufficient-water-will-reach-the-houses-dbp-139940112.html",
+      "headline_hi": "संताजी महाराज की जयंती पर दिखी एकजुटता निकाली बाइक रैली, 28 यूनिट रक्तदान किया",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/a-bike-rally-was-organised-in-solidarity-on-the-birth-anniversary-of-santji-maharaj-28-units-of-blood-were-donated-dbp-139939861.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2430,18 +2835,6 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-10",
       "district": "rajnandgaon",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "संताजी महाराज की जयंती पर दिखी एकजुटता निकाली बाइक रैली, 28 यूनिट रक्तदान किया",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/a-bike-rally-was-organised-in-solidarity-on-the-birth-anniversary-of-santji-maharaj-28-units-of-blood-were-donated-dbp-139939861.html",
-      "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-10",
-      "district": "rajnandgaon",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
@@ -2453,14 +2846,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
-      "district": "raipur",
+      "district": "rajnandgaon",
       "category": "Water Supply & Sanitation",
       "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "निर्देश को 13 दिन गुजरे... : अफसर विधानसभा में व्यस्त रायपुर समेत 937 प्लांटों के पानी की जांच तक नहीं",
+      "headline_hi": "ममता नगर बनेगी नाली, पाइपलाइन जुड़ते ही घरों तक पहुंचेगा पर्याप्त पानी",
       "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/13-days-have-passed-since-the-directive-dbp-139940683.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/mamta-nagar-will-become-a-drain-as-soon-as-the-pipeline-is-connected-sufficient-water-will-reach-the-houses-dbp-139940112.html",
+      "fetched_at": "2026-12-10T18:43:18"
+    },
+    {
+      "date": "2026-12-10",
+      "district": "raipur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "मियाद खत्म, अब सुनवाई : मास्टर प्लान पर विवाद... फिर भी 129 आपत्तियां; एमआर सड़कों का ज्यादा विरोध",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/controversy-over-master-plan-still-129-objections-more-opposition-to-mr-roads-dbp-139940757.html",
       "fetched_at": "2026-12-10T18:43:18"
     },
     {
@@ -2501,18 +2906,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-10",
-      "district": "raipur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "मियाद खत्म, अब सुनवाई : मास्टर प्लान पर विवाद... फिर भी 129 आपत्तियां; एमआर सड़कों का ज्यादा विरोध",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/controversy-over-master-plan-still-129-objections-more-opposition-to-mr-roads-dbp-139940757.html",
-      "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-10",
       "district": "raigarh",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -2522,90 +2915,6 @@ window.DASHBOARD_DATA = {
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-traffic-police-constable-suicide-case-death-update-139946804.html",
       "fetched_at": "2026-12-10T18:43:18"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "durg-bhilai",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "अमेरिका में जो दवाई बैन, उसकी सप्लाई छत्तीसगढ़ से हुई : सप्लायर ने गांव में ऑफिस खोला, डार्क वेब के जरिए डील, पेमेंट बिटकॉइन में",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/ncb-drug-racket-raipur-bhilai-arrest-dark-web-bitcoin-investigation-139933632.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "dhamtari",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "धमतरी में जुआ खेलते दुर्ग के 5 लोग गिरफ्तार : अर्जुनी पुलिस ने मौके से 1.54 लाख रुपए और 6 मोबाइल जब्त किये",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-gambling-arrest-durg-men-seized-cash-mobile-139935077.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "dhamtari",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "धमतरी में विहिप-बजरंग दल ने बाइक रैली निकाली : शौर्य दिवस पर कोठारी बंधुओं और कारसेवकों के बलिदान को किया याद",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-shaurya-divas-rally-vishva-hindu-parishad-bajrang-dal-139934393.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "dhamtari",
-      "category": "Public Safety & Infrastructure Hazards",
-      "theme": "safety_hazard_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बच्चों को बचाने ट्रक ने तोड़ा 33 KV बिजली पोल : धमतरी में पेड़ से टकराया ट्रक, ड्राइवर सुरक्षित; हादसे के वक्त चालू थी लाइन",
-      "summary_en": "Auto-classified: Public Safety & Infrastructure Hazards related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-truck-accident-saves-children-hits-electric-pole-139934028.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "dhamtari",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "पानी नहीं मिलने पर बाल्टी-साबुन लेकर निगम पहुंचे वार्डवासी : धमतरी में एक हफ्ते से संकट; महापौर ने फोरलेन काम रोककर जल्द सप्लाई का दिया आश्वासन",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-water-crisis-protest-nagarpalika-nigam-mayor-controversy-139932731.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "durg-bhilai",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "SIR की ड्यूटी कर रहे शिक्षक पर ईंट से हमला : दुर्ग में काम छोड़ने की दी धमकी, आरोपी को 2 साल की जेल",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-teacher-attacked-sir-duty-khursipar-jail-sentence-139937843.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "durg-bhilai",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "भिलाई महापौर प्रत्याशी पर कांग्रेस में सहमति नहीं बनी : 66 वार्डों के उम्मीदवार घोषित; रिसाली, भिलाई-चरौदा और जामुल के प्रत्याशियों के नाम भी जारी किए",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/congress-bhilai-jamul-charoda-candidate-list-suspense-update-139929378.html",
-      "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
@@ -2621,158 +2930,50 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-09",
-      "district": "gaurela",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "गौरेला-पेंड्रा-मरवाही जिले में चार रिक्त पदों पर उपचुनाव होगा : पंच के तीन और पार्षद के एक पद के लिए 23 दिसंबर को मतदान",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/gaurela-pendra-marwahi-panch-parshad-bypoll-election-date-139933713.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "bilaspur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बिलासपुर में ट्रैफिक पुलिस ने NH पर रोकी गाड़ियां : राज्यपाल के काफिले के लिए बीच सड़क रोके वाहन, पीछे से टकराईं 3 गाड़ियां",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-governor-raman-deka-convoy-accident-national-highway-139933134.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "dhamtari",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "धमतरी में आदिवासी समाज ने कैबिनेट का पुतला फूंका : नौकरी और प्रमोशन में आरक्षण समेत 14 मांगें; पुलिस और प्रदर्शनकारियों के बीच झूमाझटकी",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-adivasi-protest-reservation-cabinet-effigy-burning-news-139937067.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "baloda",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "सिटी कोतवाली भवन का छज्जा टूटकर ग्रामीण पर गिरा : बलौदाबाजार के पुराने भवन में पानी पी रहा ग्रामीण घायल, इलाज के बाद हालत सामान्य",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-police-station-building-collapse-accident-update-139937778.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "bilaspur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बीच सड़क केक काटा, पटाखे फोड़े, NSUI नेता पर FIR : बिलासपुर में साथियों ने मनाया जश्न, वीडियो वायरल हुआ तो पुलिस ने की कार्रवाई",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-nsui-leader-lucky-mishra-birthday-celebration-video-fir-139935019.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "bijapur",
+      "district": "kanker",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "बीजापुर में पिकअप पलटी, 3 की मौत, 22 घायल : 30 लोग सवार थे; परिसीमन बिल के खिलाफ विरोध प्रदर्शन में जा रहे थे",
+      "headline_hi": "सर्व आदिवासी समाज ने मंत्रियों के पुतले जलाए : कांकेर में पांच मांगों को लेकर प्रदर्शन;आरक्षण, UCC, भर्ती नीति और राजनीतिक प्रतिनिधित्व पर रखी मांग",
       "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-national-highway-pickup-accident-death-update-139934344.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/kanker-protest-adivasi-samaj-reservation-ucc-recruitment-demand-139936265.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "bemetara",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
+      "district": "jashpur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "रास्ता बंद होने पर ग्रामीणों ने स्कूल में की तालाबंदी : साजा-सिल्हाटी-गंडई मार्ग पर 3 घंटे चक्काजाम, SDM ने शुरू कराया सड़क निर्माण",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/saja-silhati-gandai-road-protest-bemetara-school-lockdown-sdm-action-139932764.html",
+      "headline_hi": "लोन दिलाने के नाम पर 6 लाख की ठगी : खाली चेक से अमाउंट दूसरे खाते में ट्रांसफर, बैंक मैनेजर समेत 3 पर आरोप; एक गिरफ्तार",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/raigarh-bank-fraud-arrest-tumla-police-sbi-manager-investigation-139936679.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "bemetara",
-      "category": "Agriculture & Farmer Welfare",
-      "theme": "farmer_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बेमेतरा में 1.07 लाख मीट्रिक टन धान खरीदी : 157 केंद्रों पर खरीदी जारी; 3,713 नए किसानों का पंजीयन, लक्ष्य का 10.99% उपार्जन",
-      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-dhan-kharidi-update-farmers-registration-target-139933643.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "bemetara",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बेमेतरा में एथेनॉल प्लांट का गंदा पानी खेतों में पहुंचा : किसानों ने लगाया 50 एकड़ धान की फसल खराब होने का आरोप; जांच-मुआवजे की मांग",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-farmers-protest-ethanol-plant-contaminated-water-crop-damage-139937546.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "balrampur",
-      "category": "Public Safety & Infrastructure Hazards",
-      "theme": "safety_hazard_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "करंट वाले तार से नीलगाय के बच्चे का शिकार : जीआई तार बिछाकर छोड़ा था करंट, मांस लेकर जा रहे ससुर-दामाद समेत 3 गिरफ्तार",
-      "summary_en": "Auto-classified: Public Safety & Infrastructure Hazards related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/ramanujganj-nilgai-shikar-arrest-current-wire-forest-department-139932875.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "baloda",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बलौदाबाजार जिला जेल का निरीक्षण : अधिकारियों ने बंदियों की सुविधाएं, स्वास्थ्य सेवाएं और निःशुल्क कानूनी मदद की व्यवस्था देखी",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-district-jail-inspection-officials-visit-health-check-139938142.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "ambikapur",
+      "district": "jashpur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "चोरी के शक में भाजपा नेत्री के पति को पीटा,VIDEO : सरगुजा में TI-पुलिसकर्मियों के खिलाफ SP से शिकायत, भतीजे से पूछताछ करने पहुंची थी पुलिस",
+      "headline_hi": "मवेशियों से भरी पिकअप पेड़ से टकराकर पलटी : एक गौवंश की मौत, ड्राइवर फरार; सन्ना पुलिस ने वाहन कब्जे में लेकर जांच शुरू की",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-police-assault-bjp-leader-husband-dhaurpur-thana-video-139938096.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/jashpur-sanna-pickup-cattle-accident-driver-absconding-case-139937115.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "balod",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "district": "jashpur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "आदिवासी समाज ने सीएम और मंत्रिमंडल का पुतला जलाया : बालोद में 1,500 लोगों ने आरक्षण समेत कई मांगों को लेकर रैली निकाली",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/balod-adivasi-samaj-protest-reservation-vidhansabha-gherao-update-139936079.html",
+      "headline_hi": "पत्थलगांव में दौली लहराकर लोगों को डराने वाला गिरफ्तार : पुलिस ने घेराबंदी कर पकड़ा; धारदार औजार जब्त, आर्म्स एक्ट में केस दर्ज",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/pathalgaon-jashpur-miscreant-arrested-arms-act-case-139937337.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
@@ -2801,38 +3002,158 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-09",
-      "district": "sukma",
+      "district": "gaurela",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "गौरेला-पेंड्रा-मरवाही जिले में चार रिक्त पदों पर उपचुनाव होगा : पंच के तीन और पार्षद के एक पद के लिए 23 दिसंबर को मतदान",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gaurela/news/gaurela-pendra-marwahi-panch-parshad-bypoll-election-date-139933713.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "dhamtari",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "धमतरी में जुआ खेलते दुर्ग के 5 लोग गिरफ्तार : अर्जुनी पुलिस ने मौके से 1.54 लाख रुपए और 6 मोबाइल जब्त किये",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-gambling-arrest-durg-men-seized-cash-mobile-139935077.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "durg-bhilai",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "SIR की ड्यूटी कर रहे शिक्षक पर ईंट से हमला : दुर्ग में काम छोड़ने की दी धमकी, आरोपी को 2 साल की जेल",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-teacher-attacked-sir-duty-khursipar-jail-sentence-139937843.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "durg-bhilai",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "भिलाई महापौर प्रत्याशी पर कांग्रेस में सहमति नहीं बनी : 66 वार्डों के उम्मीदवार घोषित; रिसाली, भिलाई-चरौदा और जामुल के प्रत्याशियों के नाम भी जारी किए",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/congress-bhilai-jamul-charoda-candidate-list-suspense-update-139929378.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "durg-bhilai",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "अमेरिका में जो दवाई बैन, उसकी सप्लाई छत्तीसगढ़ से हुई : सप्लायर ने गांव में ऑफिस खोला, डार्क वेब के जरिए डील, पेमेंट बिटकॉइन में",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/ncb-drug-racket-raipur-bhilai-arrest-dark-web-bitcoin-investigation-139933632.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "dhamtari",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "पानी नहीं मिलने पर बाल्टी-साबुन लेकर निगम पहुंचे वार्डवासी : धमतरी में एक हफ्ते से संकट; महापौर ने फोरलेन काम रोककर जल्द सप्लाई का दिया आश्वासन",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-water-crisis-protest-nagarpalika-nigam-mayor-controversy-139932731.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "dhamtari",
+      "category": "Public Safety & Infrastructure Hazards",
+      "theme": "safety_hazard_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बच्चों को बचाने ट्रक ने तोड़ा 33 KV बिजली पोल : धमतरी में पेड़ से टकराया ट्रक, ड्राइवर सुरक्षित; हादसे के वक्त चालू थी लाइन",
+      "summary_en": "Auto-classified: Public Safety & Infrastructure Hazards related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-truck-accident-saves-children-hits-electric-pole-139934028.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "dhamtari",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सुकमा में आदिवासी समाज ने पुतले फूंके : आरक्षण, रोजगार और ग्रामसभा के अधिकारों की मांग; 15 दिसंबर को रायपुर में विधानसभा घेराव का ऐलान",
+      "headline_hi": "धमतरी में विहिप-बजरंग दल ने बाइक रैली निकाली : शौर्य दिवस पर कोठारी बंधुओं और कारसेवकों के बलिदान को किया याद",
       "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/sukma/news/sukma-adivasi-samaj-protest-raipur-vidhansabha-gherao-demand-139936759.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-shaurya-divas-rally-vishva-hindu-parishad-bajrang-dal-139934393.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "jashpur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "district": "korba",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "पत्थलगांव में दौली लहराकर लोगों को डराने वाला गिरफ्तार : पुलिस ने घेराबंदी कर पकड़ा; धारदार औजार जब्त, आर्म्स एक्ट में केस दर्ज",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/pathalgaon-jashpur-miscreant-arrested-arms-act-case-139937337.html",
+      "headline_hi": "18 सूत्रीय मांगों को लेकर आदिवासी समाज का प्रदर्शन : कोरबा में सांसद-विधायक का पुतला दहन, 15 दिसंबर को विधानसभा घेराव का ऐलान",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-adivasi-samaj-protest-vidhansabha-gherao-mp-mla-effigy-burn-139938046.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "manendragarh-chirmiri-bharatpur",
+      "district": "kondagaon",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "आदिवासी समाज ने मांगों को लेकर प्रदर्शन किया : कोंडागांव में पेसा कानून, भर्ती और आरक्षण पर सरकार को चेतावनी; मंत्रियों-विधायकों के पुतले जलाए",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-tribal-protest-pesa-act-reservation-demand-update-139937441.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "bilaspur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "मनेन्द्रगढ़ में हाईमास्ट लाइटों का कनेक्शन कटा : बिजली विभाग ने कनेक्शन को अवैध बताया; नगर पालिका और जनपद पंचायत ने कनेक्शन लेने से इनकार किया",
+      "headline_hi": "बिलासपुर में ट्रैफिक पुलिस ने NH पर रोकी गाड़ियां : राज्यपाल के काफिले के लिए बीच सड़क रोके वाहन, पीछे से टकराईं 3 गाड़ियां",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/manendragarh-chirmiri-bharatpur/news/manendragarh-high-mast-light-power-disconnection-controversy-mcb-139935906.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-governor-raman-deka-convoy-accident-national-highway-139933134.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "korba",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "रिश्तेदार के घर तोड़फोड़ और धमकी के आरोप में गिरफ्तार : पुलिस ने पांचवीं बार जेल भेजा; कट्टा दिखाने का आरोप, जिला बदर करने की तैयारी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-crime-arman-khan-arrested-jail-threat-police-action-139937280.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "raipur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "तीन निगमों में कांग्रेस महापौर प्रत्याशी घोषित : बीरगांव से लुकेश्वरी, भिलाई-चरौदा से सुजीत को टिकट, भिलाई की लिस्ट अटकी, बीजेपी प्रत्याशियों का भी ऐलान",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-civic-poll-bjp-mayor-candidate-list-congress-meeting-139931446.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
@@ -2845,6 +3166,18 @@ window.DASHBOARD_DATA = {
       "headline_hi": "प्रेमनगर में कांग्रेस ने बदला वार्ड 10 का प्रत्याशी : भैयाराम का टिकट काटकर उपाध्यक्ष आलोक को बनाया उम्मीदवार; कार्यकर्ताओं की नाराजगी के बाद फैसला",
       "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/premnagar-congress-ward-candidate-list-bhayyaram-alok-sahu-news-139932490.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "sukma",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सुकमा में आदिवासी समाज ने पुतले फूंके : आरक्षण, रोजगार और ग्रामसभा के अधिकारों की मांग; 15 दिसंबर को रायपुर में विधानसभा घेराव का ऐलान",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/sukma/news/sukma-adivasi-samaj-protest-raipur-vidhansabha-gherao-demand-139936759.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
@@ -2898,18 +3231,6 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-09",
       "district": "raipur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "तीन निगमों में कांग्रेस महापौर प्रत्याशी घोषित : बीरगांव से लुकेश्वरी, भिलाई-चरौदा से सुजीत को टिकट, भिलाई की लिस्ट अटकी, बीजेपी प्रत्याशियों का भी ऐलान",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-civic-poll-bjp-mayor-candidate-list-congress-meeting-139931446.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "raipur",
       "category": "Water Supply & Sanitation",
       "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
@@ -2921,14 +3242,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-09",
-      "district": "jashpur",
+      "district": "korba",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "मवेशियों से भरी पिकअप पेड़ से टकराकर पलटी : एक गौवंश की मौत, ड्राइवर फरार; सन्ना पुलिस ने वाहन कब्जे में लेकर जांच शुरू की",
+      "headline_hi": "कोरबा में निगमकर्मी पर जानलेवा हमला, चेन-मोबाइल और कैश लूटा : ईंट-पत्थर, लाठी और रॉड से पीटा, हालत गंभीर; नाबालिग समेत 2 गिरफ्तार",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/jashpur-sanna-pickup-cattle-accident-driver-absconding-case-139937115.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-corporation-employee-attack-loot-case-video-139935102.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "raipur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "महादेव सट्टा केस... फिर देर रात खुली रायपुर कोर्ट : ED ने हर्षवर्धन को किया गिरफ्तार, हिमांशु मामले में भी आधी रात तक हुई थी सुनवाई",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/ed-arrests-harshvardhan-mahadev-betting-app-case-raipur-court-hearing-139938230.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
@@ -2945,14 +3278,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-09",
-      "district": "raipur",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
+      "district": "manendragarh-chirmiri-bharatpur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "महादेव सट्टा केस... फिर देर रात खुली रायपुर कोर्ट : ED ने हर्षवर्धन को किया गिरफ्तार, हिमांशु मामले में भी आधी रात तक हुई थी सुनवाई",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/ed-arrests-harshvardhan-mahadev-betting-app-case-raipur-court-hearing-139938230.html",
+      "headline_hi": "मनेन्द्रगढ़ में हाईमास्ट लाइटों का कनेक्शन कटा : बिजली विभाग ने कनेक्शन को अवैध बताया; नगर पालिका और जनपद पंचायत ने कनेक्शन लेने से इनकार किया",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/manendragarh-chirmiri-bharatpur/news/manendragarh-high-mast-light-power-disconnection-controversy-mcb-139935906.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
@@ -2993,86 +3326,398 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-09",
-      "district": "korba",
+      "district": "dhamtari",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "कोरबा में निगमकर्मी पर जानलेवा हमला, चेन-मोबाइल और कैश लूटा : ईंट-पत्थर, लाठी और रॉड से पीटा, हालत गंभीर; नाबालिग समेत 2 गिरफ्तार",
+      "headline_hi": "धमतरी में आदिवासी समाज ने कैबिनेट का पुतला फूंका : नौकरी और प्रमोशन में आरक्षण समेत 14 मांगें; पुलिस और प्रदर्शनकारियों के बीच झूमाझटकी",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-corporation-employee-attack-loot-case-video-139935102.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-adivasi-protest-reservation-cabinet-effigy-burning-news-139937067.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "korba",
+      "district": "bilaspur",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "रिश्तेदार के घर तोड़फोड़ और धमकी के आरोप में गिरफ्तार : पुलिस ने पांचवीं बार जेल भेजा; कट्टा दिखाने का आरोप, जिला बदर करने की तैयारी",
+      "headline_hi": "बीच सड़क केक काटा, पटाखे फोड़े, NSUI नेता पर FIR : बिलासपुर में साथियों ने मनाया जश्न, वीडियो वायरल हुआ तो पुलिस ने की कार्रवाई",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-crime-arman-khan-arrested-jail-threat-police-action-139937280.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bilaspur/news/bilaspur-nsui-leader-lucky-mishra-birthday-celebration-video-fir-139935019.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "korba",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "district": "ambikapur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "18 सूत्रीय मांगों को लेकर आदिवासी समाज का प्रदर्शन : कोरबा में सांसद-विधायक का पुतला दहन, 15 दिसंबर को विधानसभा घेराव का ऐलान",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-adivasi-samaj-protest-vidhansabha-gherao-mp-mla-effigy-burn-139938046.html",
+      "headline_hi": "चोरी के शक में भाजपा नेत्री के पति को पीटा,VIDEO : सरगुजा में TI-पुलिसकर्मियों के खिलाफ SP से शिकायत, भतीजे से पूछताछ करने पहुंची थी पुलिस",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/surguja-police-assault-bjp-leader-husband-dhaurpur-thana-video-139938096.html",
       "fetched_at": "2026-12-09T17:10:16"
     },
     {
       "date": "2026-12-09",
-      "district": "kondagaon",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "आदिवासी समाज ने मांगों को लेकर प्रदर्शन किया : कोंडागांव में पेसा कानून, भर्ती और आरक्षण पर सरकार को चेतावनी; मंत्रियों-विधायकों के पुतले जलाए",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/kondagaon-tribal-protest-pesa-act-reservation-demand-update-139937441.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "kanker",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "सर्व आदिवासी समाज ने मंत्रियों के पुतले जलाए : कांकेर में पांच मांगों को लेकर प्रदर्शन;आरक्षण, UCC, भर्ती नीति और राजनीतिक प्रतिनिधित्व पर रखी मांग",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/kanker-protest-adivasi-samaj-reservation-ucc-recruitment-demand-139936265.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-09",
-      "district": "jashpur",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "लोन दिलाने के नाम पर 6 लाख की ठगी : खाली चेक से अमाउंट दूसरे खाते में ट्रांसफर, बैंक मैनेजर समेत 3 पर आरोप; एक गिरफ्तार",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/raigarh-bank-fraud-arrest-tumla-police-sbi-manager-investigation-139936679.html",
-      "fetched_at": "2026-12-09T17:10:16"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "rajnandgaon",
+      "district": "bemetara",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "दुर्ग संभाग के सभी जिलों में बोर्ड की तर्ज पर एक साथ शुरू हुई छमाही, 15 दिसंबर तक चलेगी परीक्षा",
+      "headline_hi": "रास्ता बंद होने पर ग्रामीणों ने स्कूल में की तालाबंदी : साजा-सिल्हाटी-गंडई मार्ग पर 3 घंटे चक्काजाम, SDM ने शुरू कराया सड़क निर्माण",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-half-yearly-exams-began-simultaneously-in-all-districts-of-the-durg-division-on-the-lines-of-the-board-the-exams-will-continue-till-december-15-dbp-139918677.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/saja-silhati-gandai-road-protest-bemetara-school-lockdown-sdm-action-139932764.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "bemetara",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बेमेतरा में 1.07 लाख मीट्रिक टन धान खरीदी : 157 केंद्रों पर खरीदी जारी; 3,713 नए किसानों का पंजीयन, लक्ष्य का 10.99% उपार्जन",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-dhan-kharidi-update-farmers-registration-target-139933643.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "bemetara",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बेमेतरा में एथेनॉल प्लांट का गंदा पानी खेतों में पहुंचा : किसानों ने लगाया 50 एकड़ धान की फसल खराब होने का आरोप; जांच-मुआवजे की मांग",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-farmers-protest-ethanol-plant-contaminated-water-crop-damage-139937546.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "balrampur",
+      "category": "Public Safety & Infrastructure Hazards",
+      "theme": "safety_hazard_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "करंट वाले तार से नीलगाय के बच्चे का शिकार : जीआई तार बिछाकर छोड़ा था करंट, मांस लेकर जा रहे ससुर-दामाद समेत 3 गिरफ्तार",
+      "summary_en": "Auto-classified: Public Safety & Infrastructure Hazards related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/ramanujganj-nilgai-shikar-arrest-current-wire-forest-department-139932875.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "baloda",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सिटी कोतवाली भवन का छज्जा टूटकर ग्रामीण पर गिरा : बलौदाबाजार के पुराने भवन में पानी पी रहा ग्रामीण घायल, इलाज के बाद हालत सामान्य",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-police-station-building-collapse-accident-update-139937778.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "baloda",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बलौदाबाजार जिला जेल का निरीक्षण : अधिकारियों ने बंदियों की सुविधाएं, स्वास्थ्य सेवाएं और निःशुल्क कानूनी मदद की व्यवस्था देखी",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-district-jail-inspection-officials-visit-health-check-139938142.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "balod",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "आदिवासी समाज ने सीएम और मंत्रिमंडल का पुतला जलाया : बालोद में 1,500 लोगों ने आरक्षण समेत कई मांगों को लेकर रैली निकाली",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/balod-adivasi-samaj-protest-reservation-vidhansabha-gherao-update-139936079.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-09",
+      "district": "bijapur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बीजापुर में पिकअप पलटी, 3 की मौत, 22 घायल : 30 लोग सवार थे; परिसीमन बिल के खिलाफ विरोध प्रदर्शन में जा रहे थे",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-national-highway-pickup-accident-death-update-139934344.html",
+      "fetched_at": "2026-12-09T17:10:16"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "dhamtari",
+      "category": "Administrative Accountability",
+      "theme": "admin_accountability_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "धमतरी के छात्रावास में दिव्यांग छात्रा की मौत : कलेक्टर ने जांच के लिए एसडीएम की अध्यक्षता में समिति बनाई, कहा- लापरवाही मिलने पर कार्रवाई होगी",
+      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-residential-school-divyang-student-death-investigation-committee-139926148.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "bijapur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "भाजपा ने दो नगर पंचायतों के पार्षद प्रत्याशी घोषित किए : भैरमगढ़ और भोपालपटनम के 15-15 वार्डों की सूची जारी, अध्यक्ष पद के नामों का इंतजार",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bhairamgarh-bhopalpatnam-bjp-candidate-list-bijapur-election-news-139925316.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "bijapur",
+      "category": "Wildlife & Forest Governance",
+      "theme": "wildlife_issue_auto",
+      "severity": "Low",
+      "is_civic_problem": true,
+      "headline_hi": "60 साल बाद इंद्रावती टाइगर रिजर्व में दिखा भारतीय भेड़िया : बीजापुर वन विभाग को मिला वीडियो के रूप में पहला दस्तावेजी प्रमाण",
+      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-indravati-tiger-reserve-indian-grey-wolf-video-sighting-139923822.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "dhamtari",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "धान खरीदी की लिमिट और तारीख बढ़ाने की मांग : किसान यूनियन ने कलेक्टर को सौंपा ज्ञापन; फसल नुकसान पर मुआवजा और कर्ज माफी भी मांगी",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-kisan-union-memorandum-paddy-procurement-compensation-demand-139927362.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "janjgir",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "जांजगीर-चांपा में युवक की संदिग्ध मौत : भोजपुर में घर के अंदर फांसी पर लटका मिला शव, मौत का कारण अज्ञात; पुलिस जांच में जुटी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/bhojpur-janjgir-champa-youth-death-case-investigation-139925465.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "durg-bhilai",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "दुर्ग पुलिस ने 157 गुंडा-निगरानी बदमाशों की जांच की : बंधपत्र भरवाकर अपराध से दूर रहने की हिदायत दी",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-police-action-gunda-badmash-checking-list-update-139926825.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "kabirdham",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सड़क किनारे दुकानें और पार्किंग से बिगड़ी व्यवस्था",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/roadside-shops-and-parking-spoiled-the-system-dbp-139920077.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "bemetara",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बेमेतरा में अवैध शराब बेचने वाले 3 आरोपी गिरफ्तार : पुलिस ने 35 पौवा शराब और बाइक जब्त की; तीन आरोपियों को कोर्ट ने भेजा जेल",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-police-arrest-illegal-liquor-smugglers-seize-bike-139926758.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "bijapur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "बीजापुर की दो नगर पंचायतों में भाजपा-कांग्रेस के प्रत्याशी घोषित : भैरमगढ़ से अजीत के सामने मनधर परबुलिया, भोपालपटनम में वेंकट यालम से भिड़ेंगे कामेश्वर गौतम",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-nagar-panchayat-president-candidate-list-ajit-samrat-venkat-139926720.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "balod",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "तांदुला नदी पुल के पास झुका बिजली का खंभा, हादसे होने की बढ़ी आशंका",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/electric-pole-tilted-near-tandula-river-bridge-increasing-the-risk-of-accident-dbp-139918968.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "balrampur",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "नहर का गेट खुला रहने से खेतों में पानी भरा : 40 से ज्यादा किसानों की फसल बर्बाद, बोआई की तैयारी पर भी असर",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/ramanujganj-bhavarmal-canal-water-crop-damage-farmers-protest-139923036.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "baloda",
+      "category": "Administrative Accountability",
+      "theme": "admin_accountability_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "त्रुटि सुधार के आवेदन लंबित...तीन नायब तहसीलदारों को नोटिस : कलेक्टर ने की समीक्षा, लापरवाही पर जताई नाराजगी; शिकायतें समय पर निपटाने के दिए निर्देश",
+      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-collector-kuldeep-sharma-review-meeting-notice-tehsildar-139925577.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "balod",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "पुल के पास सड़क पर बिखरी गिट्टी साइकिल और बाइक चालक परेशान",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/ballast-scattered-on-the-road-near-the-bridge-cyclists-and-bike-riders-troubled-dbp-139918964.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "balod",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सड़क के एक किनारे स्टॉपर लगाने से वाहन चालकों को हो रही दिक्कत",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/drivers-are-facing-problems-due-to-the-stopper-placed-on-one-side-of-the-road-dbp-139918967.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "kanker",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "मितानिन बोलीं-धर्म बदलने का दबाव बनाती हैं दोनों ट्रेनर : परेशान होकर छोड़ा काम, कहा-बैठकों में होता है ईसाई धर्म का प्रचार, प्रशिक्षकों को हटाने की मांग",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/kanker-mitanin-protest-religious-conversion-allegation-chhattisgarh-139925966.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "balod",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "जिले के अस्पतालों में अब शाम 4 से 6 बजे तक ओपीडी",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/opd-in-district-hospitals-will-now-be-open-from-4-pm-to-6-pm-dbp-139919481.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "ambikapur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "सीएमडीसी के खिलाफ ग्रामीणों ने खोला मोर्चा,बाक्साइट उत्खनन का विरोध : भाजपा नेत्री के साथ मारपीट के बाद बढ़ा आक्रोश, कलेक्टर को ज्ञापन सौंपा",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/mainpat-bauxite-mining-protest-bjp-leader-assault-collector-memorandum-139924390.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "ambikapur",
+      "category": "Administrative Accountability",
+      "theme": "admin_accountability_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "अंबिकापुर में गैंगवार मामले में प्रभारी सस्पेंड, SI लाइन अटैच : ठेकेदार के घर में घुसकर की गई थी मारपीट, SSP ने लापरवाही पर किया एक्शन",
+      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-gangwar-contractor-house-attack-ssp-action-suspension-139926739.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "kabirdham",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "भोरमदेव से सरोधा बांध तक की सड़क बदहाल",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/the-road-from-bhoramdev-to-sarodha-dam-is-in-bad-condition-dbp-139920081.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "kanker",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "नरहरपुर चुनाव...भाजपा ने 15 वार्डों में पार्षद प्रत्याशी घोषित किए : 2 पुराने पार्षदों को फिर टिकट; अध्यक्ष पद पर आसकरण ध्रुव का नाम आगे",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/narharpur-nagar-panchayat-elections-bjp-candidates-list-askaran-dhruv-139923941.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "kanker",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "नरहरपुर में भाजपा-कांग्रेस ने घोषित किए अध्यक्ष पद के प्रत्याशी : BJP के आसकरण को कांग्रेस के मुकेश देंगे चुनौती,15 वार्डों के भाजपा उम्मीदवार भी घोषित",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/narharpur-nagar-panchayat-president-bjp-candidate-list-update-139926374.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "raipur",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "रायपुर में 2 दिन नॉनवेज की बिक्री पर बैन : 16 और 18 दिसंबर को मांस-मटन की दुकानें रहेंगी बंद, होटलों में भी नहीं बिकेगा",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-meat-shops-closed-non-veg-ban-taran-taran-guru-ghasidas-jayanti-139926241.html",
       "fetched_at": "2026-12-08T14:45:47"
     },
     {
@@ -3138,37 +3783,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-08",
       "district": "rajnandgaon",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "फ्लाईओवर के नीचे फेंक रहे कचरा, फैल रही गंदगी",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/garbage-being-thrown-under-the-flyover-spreading-filth-dbp-139918679.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "bemetara",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बेमेतरा में अवैध शराब बेचने वाले 3 आरोपी गिरफ्तार : पुलिस ने 35 पौवा शराब और बाइक जब्त की; तीन आरोपियों को कोर्ट ने भेजा जेल",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bemetara/news/bemetara-police-arrest-illegal-liquor-smugglers-seize-bike-139926758.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "durg-bhilai",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "दुर्ग पुलिस ने 157 गुंडा-निगरानी बदमाशों की जांच की : बंधपत्र भरवाकर अपराध से दूर रहने की हिदायत दी",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/durg-bhilai/news/durg-police-action-gunda-badmash-checking-list-update-139926825.html",
+      "headline_hi": "दुर्ग संभाग के सभी जिलों में बोर्ड की तर्ज पर एक साथ शुरू हुई छमाही, 15 दिसंबर तक चलेगी परीक्षा",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-half-yearly-exams-began-simultaneously-in-all-districts-of-the-durg-division-on-the-lines-of-the-board-the-exams-will-continue-till-december-15-dbp-139918677.html",
       "fetched_at": "2026-12-08T14:45:47"
     },
     {
@@ -3185,194 +3806,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-08",
-      "district": "ambikapur",
-      "category": "Administrative Accountability",
-      "theme": "admin_accountability_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "अंबिकापुर में गैंगवार मामले में प्रभारी सस्पेंड, SI लाइन अटैच : ठेकेदार के घर में घुसकर की गई थी मारपीट, SSP ने लापरवाही पर किया एक्शन",
-      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/ambikapur-gangwar-contractor-house-attack-ssp-action-suspension-139926739.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "ambikapur",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "सीएमडीसी के खिलाफ ग्रामीणों ने खोला मोर्चा,बाक्साइट उत्खनन का विरोध : भाजपा नेत्री के साथ मारपीट के बाद बढ़ा आक्रोश, कलेक्टर को ज्ञापन सौंपा",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/mainpat-bauxite-mining-protest-bjp-leader-assault-collector-memorandum-139924390.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "balod",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "जिले के अस्पतालों में अब शाम 4 से 6 बजे तक ओपीडी",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/opd-in-district-hospitals-will-now-be-open-from-4-pm-to-6-pm-dbp-139919481.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "balod",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "तांदुला नदी पुल के पास झुका बिजली का खंभा, हादसे होने की बढ़ी आशंका",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/electric-pole-tilted-near-tandula-river-bridge-increasing-the-risk-of-accident-dbp-139918968.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "balod",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "सड़क के एक किनारे स्टॉपर लगाने से वाहन चालकों को हो रही दिक्कत",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/drivers-are-facing-problems-due-to-the-stopper-placed-on-one-side-of-the-road-dbp-139918967.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "balod",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "पुल के पास सड़क पर बिखरी गिट्टी साइकिल और बाइक चालक परेशान",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/ballast-scattered-on-the-road-near-the-bridge-cyclists-and-bike-riders-troubled-dbp-139918964.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "baloda",
-      "category": "Administrative Accountability",
-      "theme": "admin_accountability_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "त्रुटि सुधार के आवेदन लंबित...तीन नायब तहसीलदारों को नोटिस : कलेक्टर ने की समीक्षा, लापरवाही पर जताई नाराजगी; शिकायतें समय पर निपटाने के दिए निर्देश",
-      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/baloda/news/balodabazar-collector-kuldeep-sharma-review-meeting-notice-tehsildar-139925577.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "balrampur",
+      "district": "rajnandgaon",
       "category": "Water Supply & Sanitation",
       "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "नहर का गेट खुला रहने से खेतों में पानी भरा : 40 से ज्यादा किसानों की फसल बर्बाद, बोआई की तैयारी पर भी असर",
+      "headline_hi": "फ्लाईओवर के नीचे फेंक रहे कचरा, फैल रही गंदगी",
       "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/ramanujganj-bhavarmal-canal-water-crop-damage-farmers-protest-139923036.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "bijapur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "बीजापुर की दो नगर पंचायतों में भाजपा-कांग्रेस के प्रत्याशी घोषित : भैरमगढ़ से अजीत के सामने मनधर परबुलिया, भोपालपटनम में वेंकट यालम से भिड़ेंगे कामेश्वर गौतम",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-nagar-panchayat-president-candidate-list-ajit-samrat-venkat-139926720.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "bijapur",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "भाजपा ने दो नगर पंचायतों के पार्षद प्रत्याशी घोषित किए : भैरमगढ़ और भोपालपटनम के 15-15 वार्डों की सूची जारी, अध्यक्ष पद के नामों का इंतजार",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bhairamgarh-bhopalpatnam-bjp-candidate-list-bijapur-election-news-139925316.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "bijapur",
-      "category": "Wildlife & Forest Governance",
-      "theme": "wildlife_issue_auto",
-      "severity": "Low",
-      "is_civic_problem": true,
-      "headline_hi": "60 साल बाद इंद्रावती टाइगर रिजर्व में दिखा भारतीय भेड़िया : बीजापुर वन विभाग को मिला वीडियो के रूप में पहला दस्तावेजी प्रमाण",
-      "summary_en": "Auto-classified: Wildlife & Forest Governance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/bijapur/news/bijapur-indravati-tiger-reserve-indian-grey-wolf-video-sighting-139923822.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "dhamtari",
-      "category": "Administrative Accountability",
-      "theme": "admin_accountability_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "धमतरी के छात्रावास में दिव्यांग छात्रा की मौत : कलेक्टर ने जांच के लिए एसडीएम की अध्यक्षता में समिति बनाई, कहा- लापरवाही मिलने पर कार्रवाई होगी",
-      "summary_en": "Auto-classified: Administrative Accountability related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-residential-school-divyang-student-death-investigation-committee-139926148.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "dhamtari",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "धान खरीदी की लिमिट और तारीख बढ़ाने की मांग : किसान यूनियन ने कलेक्टर को सौंपा ज्ञापन; फसल नुकसान पर मुआवजा और कर्ज माफी भी मांगी",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/dhamtari/news/dhamtari-kisan-union-memorandum-paddy-procurement-compensation-demand-139927362.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "janjgir",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "जांजगीर-चांपा में युवक की संदिग्ध मौत : भोजपुर में घर के अंदर फांसी पर लटका मिला शव, मौत का कारण अज्ञात; पुलिस जांच में जुटी",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/bhojpur-janjgir-champa-youth-death-case-investigation-139925465.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "korba",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "शव ले जाने के लिए मांगे 3-4 हजार रुपए : कोरबा में सरकारी एंबुलेंस चालक पर आरोप; अस्पताल प्रबंधन ने शुरू की जांच",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-medical-college-ambulance-controversy-shav-yatra-charges-139922670.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "raipur",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "रायपुर में 2 दिन नॉनवेज की बिक्री पर बैन : 16 और 18 दिसंबर को मांस-मटन की दुकानें रहेंगी बंद, होटलों में भी नहीं बिकेगा",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-meat-shops-closed-non-veg-ban-taran-taran-guru-ghasidas-jayanti-139926241.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/garbage-being-thrown-under-the-flyover-spreading-filth-dbp-139918679.html",
       "fetched_at": "2026-12-08T14:45:47"
     },
     {
@@ -3425,18 +3866,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-08",
-      "district": "kabirdham",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "सड़क किनारे दुकानें और पार्किंग से बिगड़ी व्यवस्था",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/roadside-shops-and-parking-spoiled-the-system-dbp-139920077.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
       "district": "raigarh",
       "category": "Water Supply & Sanitation",
       "theme": "water_sanitation_issue_auto",
@@ -3454,58 +3883,34 @@ window.DASHBOARD_DATA = {
       "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
+      "headline_hi": "शव ले जाने के लिए मांगे 3-4 हजार रुपए : कोरबा में सरकारी एंबुलेंस चालक पर आरोप; अस्पताल प्रबंधन ने शुरू की जांच",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-medical-college-ambulance-controversy-shav-yatra-charges-139922670.html",
+      "fetched_at": "2026-12-08T14:45:47"
+    },
+    {
+      "date": "2026-12-08",
+      "district": "korba",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
       "headline_hi": "बीमारी से परेशान महिला ने जहरीला पदार्थ खाया : कोरबा जिला अस्पताल में मौत; जम्मू में मजदूरी कर रहा था पति, पुलिस ने मर्ग कायम किया",
       "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-woman-death-suicide-case-hospital-update-139926482.html",
       "fetched_at": "2026-12-08T14:45:47"
     },
     {
-      "date": "2026-12-08",
-      "district": "kanker",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "date": "2026-12-07",
+      "district": "janjgir",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "नरहरपुर चुनाव...भाजपा ने 15 वार्डों में पार्षद प्रत्याशी घोषित किए : 2 पुराने पार्षदों को फिर टिकट; अध्यक्ष पद पर आसकरण ध्रुव का नाम आगे",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/narharpur-nagar-panchayat-elections-bjp-candidates-list-askaran-dhruv-139923941.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "kanker",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "नरहरपुर में भाजपा-कांग्रेस ने घोषित किए अध्यक्ष पद के प्रत्याशी : BJP के आसकरण को कांग्रेस के मुकेश देंगे चुनौती,15 वार्डों के भाजपा उम्मीदवार भी घोषित",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/narharpur-nagar-panchayat-president-bjp-candidate-list-update-139926374.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "kanker",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "मितानिन बोलीं-धर्म बदलने का दबाव बनाती हैं दोनों ट्रेनर : परेशान होकर छोड़ा काम, कहा-बैठकों में होता है ईसाई धर्म का प्रचार, प्रशिक्षकों को हटाने की मांग",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kanker/news/kanker-mitanin-protest-religious-conversion-allegation-chhattisgarh-139925966.html",
-      "fetched_at": "2026-12-08T14:45:47"
-    },
-    {
-      "date": "2026-12-08",
-      "district": "kabirdham",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "भोरमदेव से सरोधा बांध तक की सड़क बदहाल",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/the-road-from-bhoramdev-to-sarodha-dam-is-in-bad-condition-dbp-139920081.html",
-      "fetched_at": "2026-12-08T14:45:47"
+      "headline_hi": "सहकारी समिति में नियुक्तियों को लेकर विवाद, आज धरना",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/dispute-over-appointments-in-the-cooperative-society-protest-today-dbp-139908536.html",
+      "fetched_at": "2026-12-07T13:58:45"
     },
     {
       "date": "2026-12-07",
@@ -3557,14 +3962,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-07",
-      "district": "janjgir",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "district": "jashpur",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "सहकारी समिति में नियुक्तियों को लेकर विवाद, आज धरना",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/janjgir/news/dispute-over-appointments-in-the-cooperative-society-protest-today-dbp-139908536.html",
+      "headline_hi": "आधे घंटे के लिए कार मांगकर शिक्षक का अपहरण : जशपुर पुलिस ने दो आरोपियों को पकड़ा, पैसे वसूलने की थी मंशा",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/jashpur-teacher-kidnapping-case-police-arrest-shakti-district-accused-139916615.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
@@ -3581,14 +3986,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-07",
-      "district": "jashpur",
+      "district": "raigarh",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "आधे घंटे के लिए कार मांगकर शिक्षक का अपहरण : जशपुर पुलिस ने दो आरोपियों को पकड़ा, पैसे वसूलने की थी मंशा",
+      "headline_hi": "रायगढ़ में मध्यान्ह-भोजन व्यवस्था महिला समूह को सौंपने की मांग : कांग्रेस ने राष्ट्रपति के नाम सौंपा आवेदन, बोले- शासन के इस निर्णय से हजारों महिलाएं हो जाएगी बेरोजगार",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/jashpur-teacher-kidnapping-case-police-arrest-shakti-district-accused-139916615.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-congress-protest-mid-day-meal-privatization-women-employment-139917070.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
@@ -3666,18 +4071,6 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-07",
       "district": "raigarh",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "स्कूटी सवार की आंखों में मिर्ची डालकर लूटे 9.50 लाख : रायगढ़ में 3 युवकों ने दिया वारदात को अंजाम; तलाश में जुटी पुलिस",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-loot-case-chilli-powder-attack-indira-nagar-police-investigation-139913968.html",
-      "fetched_at": "2026-12-07T13:58:45"
-    },
-    {
-      "date": "2026-12-07",
-      "district": "raigarh",
       "category": "Corruption & Financial Fraud",
       "theme": "financial_fraud_auto",
       "severity": "High",
@@ -3701,50 +4094,38 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-07",
-      "district": "raigarh",
+      "district": "rajnandgaon",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "रायगढ़ में मध्यान्ह-भोजन व्यवस्था महिला समूह को सौंपने की मांग : कांग्रेस ने राष्ट्रपति के नाम सौंपा आवेदन, बोले- शासन के इस निर्णय से हजारों महिलाएं हो जाएगी बेरोजगार",
+      "headline_hi": "अग्निवीर बनने 12वीं के विद्यार्थियों को स्कूलों में दी जाएगी ट्रेनिंग",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-congress-protest-mid-day-meal-privatization-women-employment-139917070.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/12th-class-students-will-be-given-training-in-schools-to-become-agniveers-dbp-139908685.html",
+      "fetched_at": "2026-12-07T13:58:45"
+    },
+    {
+      "date": "2026-12-07",
+      "district": "raigarh",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "स्कूटी सवार की आंखों में मिर्ची डालकर लूटे 9.50 लाख : रायगढ़ में 3 युवकों ने दिया वारदात को अंजाम; तलाश में जुटी पुलिस",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-loot-case-chilli-powder-attack-indira-nagar-police-investigation-139913968.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
       "date": "2026-12-07",
       "district": "rajnandgaon",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "दूध बंद कराने पशुपालक आधी रात पहुंचे जिला अस्पताल, पुलिस ने खदेड़ा",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/cattle-farmers-reached-the-district-hospital-at-midnight-to-stop-milk-production-but-were-chased-away-by-the-police-dbp-139908680.html",
-      "fetched_at": "2026-12-07T13:58:45"
-    },
-    {
-      "date": "2026-12-07",
-      "district": "raipur",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "CGPSC घोटाला, टामन सोनवानी-जीवन किशोर ध्रुव को जमानत : सुप्रीम कोर्ट से बेल; 2 साल से जेल में बंद पूर्व अध्यक्ष, लेकिन बाहर नहीं आ सकेंगे",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/cgpsc-scam-taman-singh-sonwani-jeevan-kishor-dhruv-bail-supreme-court-139913985.html",
-      "fetched_at": "2026-12-07T13:58:45"
-    },
-    {
-      "date": "2026-12-07",
-      "district": "surajpur",
       "category": "Agriculture & Farmer Welfare",
       "theme": "farmer_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "शिवनगर जंगल में दो हाथी पहुंचे : सात गांवों के आसपास फसलों को नुकसान पहुंचा रहे; वन विभाग ने ग्रामीणों को सतर्क रहने को कहा",
+      "headline_hi": "तूफान में भी खड़ी रही धान की फसल, जैविक खेती ने दिखाई ताकत, उत्पादन भी बढ़ गया",
       "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-wild-elephants-crop-damage-shivnagar-forest-alert-139915623.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-rice-crop-stood-firm-even-during-the-storm-organic-farming-demonstrated-its-strength-and-production-increased-dbp-139908683.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
@@ -3798,6 +4179,18 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-07",
       "district": "rajnandgaon",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "दूध बंद कराने पशुपालक आधी रात पहुंचे जिला अस्पताल, पुलिस ने खदेड़ा",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/cattle-farmers-reached-the-district-hospital-at-midnight-to-stop-milk-production-but-were-chased-away-by-the-police-dbp-139908680.html",
+      "fetched_at": "2026-12-07T13:58:45"
+    },
+    {
+      "date": "2026-12-07",
+      "district": "rajnandgaon",
       "category": "Public Protest & Citizen Grievance",
       "theme": "protest_grievance_auto",
       "severity": "Medium",
@@ -3810,25 +4203,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-07",
       "district": "rajnandgaon",
-      "category": "Agriculture & Farmer Welfare",
-      "theme": "farmer_grievance_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "तूफान में भी खड़ी रही धान की फसल, जैविक खेती ने दिखाई ताकत, उत्पादन भी बढ़ गया",
-      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/the-rice-crop-stood-firm-even-during-the-storm-organic-farming-demonstrated-its-strength-and-production-increased-dbp-139908683.html",
-      "fetched_at": "2026-12-07T13:58:45"
-    },
-    {
-      "date": "2026-12-07",
-      "district": "rajnandgaon",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "अग्निवीर बनने 12वीं के विद्यार्थियों को स्कूलों में दी जाएगी ट्रेनिंग",
+      "headline_hi": "बच्चों को पढ़ाने वाले 5019 शिक्षक देंगे पात्रता परीक्षा",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/12th-class-students-will-be-given-training-in-schools-to-become-agniveers-dbp-139908685.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/5019-teachers-who-teach-children-will-appear-for-the-eligibility-test-dbp-139908684.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
@@ -3869,26 +4250,38 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-07",
-      "district": "rajnandgaon",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
+      "district": "raipur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
+      "is_civic_problem": true,
+      "headline_hi": "CGPSC घोटाला, टामन सोनवानी-जीवन किशोर ध्रुव को जमानत : सुप्रीम कोर्ट से बेल; 2 साल से जेल में बंद पूर्व अध्यक्ष, लेकिन बाहर नहीं आ सकेंगे",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/cgpsc-scam-taman-singh-sonwani-jeevan-kishor-dhruv-bail-supreme-court-139913985.html",
+      "fetched_at": "2026-12-07T13:58:45"
+    },
+    {
+      "date": "2026-12-07",
+      "district": "surajpur",
+      "category": "Agriculture & Farmer Welfare",
+      "theme": "farmer_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "बच्चों को पढ़ाने वाले 5019 शिक्षक देंगे पात्रता परीक्षा",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/5019-teachers-who-teach-children-will-appear-for-the-eligibility-test-dbp-139908684.html",
+      "headline_hi": "शिवनगर जंगल में दो हाथी पहुंचे : सात गांवों के आसपास फसलों को नुकसान पहुंचा रहे; वन विभाग ने ग्रामीणों को सतर्क रहने को कहा",
+      "summary_en": "Auto-classified: Agriculture & Farmer Welfare related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/surajpur/news/surajpur-wild-elephants-crop-damage-shivnagar-forest-alert-139915623.html",
       "fetched_at": "2026-12-07T13:58:45"
     },
     {
       "date": "2026-12-06",
       "district": "balod",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "महाराष्ट्र से जुड़ा पशु तस्करी का नेटवर्क मास्टरमाइंड तक नहीं पहुंच पा रही पुलिस",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/maharashtra-based-animal-smuggling-network-police-unable-to-reach-mastermind-dbp-139899013.html",
+      "headline_hi": "पलारी में जच्चा-बच्चा की मौत के बाद दो स्वास्थ्यकर्मी हटाए : विधायक बोलीं- सिर्फ ट्रांसफर नहीं, दोषियों पर हो सख्त कार्रवाई और निष्पक्ष जांच",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/palari-balod-health-center-death-case-mla-sangeeta-sinha-action-139901917.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -3917,18 +4310,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-06",
-      "district": "ambikapur",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "शिविर में लोगों की मुफ्त में की गई स्वास्थ्य जांच",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/free-health-check-up-of-people-was-done-in-the-camp-dbp-139898560.html",
-      "fetched_at": "2026-12-06T12:21:38"
-    },
-    {
-      "date": "2026-12-06",
       "district": "balod",
       "category": "Corruption & Financial Fraud",
       "theme": "financial_fraud_auto",
@@ -3953,26 +4334,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-06",
-      "district": "ambikapur",
+      "district": "balod",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "पहाड़ी कोरवाओं की बस्ती तक पहुंचेगी सड़क",
+      "headline_hi": "महाराष्ट्र से जुड़ा पशु तस्करी का नेटवर्क मास्टरमाइंड तक नहीं पहुंच पा रही पुलिस",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/the-road-will-reach-the-settlement-of-hill-korwas-dbp-139898243.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/maharashtra-based-animal-smuggling-network-police-unable-to-reach-mastermind-dbp-139899013.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
       "date": "2026-12-06",
-      "district": "balod",
+      "district": "ambikapur",
       "category": "Healthcare & Public Health",
       "theme": "health_facility_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "पलारी में जच्चा-बच्चा की मौत के बाद दो स्वास्थ्यकर्मी हटाए : विधायक बोलीं- सिर्फ ट्रांसफर नहीं, दोषियों पर हो सख्त कार्रवाई और निष्पक्ष जांच",
+      "headline_hi": "36.9 करोड़ रुपए से बनेगा जिला अस्पताल का नया भवन, अब 100 की जगह 220 बेड की सुविधा ​मिलेगी",
       "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balod/news/palari-balod-health-center-death-case-mla-sangeeta-sinha-action-139901917.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/the-new-district-hospital-building-will-be-constructed-at-a-cost-of-369-crore-with-220-beds-instead-of-100-dbp-139898249.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -3990,13 +4371,13 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-06",
       "district": "ambikapur",
-      "category": "Healthcare & Public Health",
-      "theme": "health_facility_issue_auto",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "36.9 करोड़ रुपए से बनेगा जिला अस्पताल का नया भवन, अब 100 की जगह 220 बेड की सुविधा ​मिलेगी",
-      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/the-new-district-hospital-building-will-be-constructed-at-a-cost-of-369-crore-with-220-beds-instead-of-100-dbp-139898249.html",
+      "headline_hi": "पहाड़ी कोरवाओं की बस्ती तक पहुंचेगी सड़क",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/the-road-will-reach-the-settlement-of-hill-korwas-dbp-139898243.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -4021,6 +4402,18 @@ window.DASHBOARD_DATA = {
       "headline_hi": "पांच साल से सौर प्लांट खराब, पानी के लिए भटक रहे देवसिल के लोग",
       "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/the-solar-plant-has-been-out-of-order-for-five-years-leaving-the-residents-of-devsil-searching-for-water-dbp-139898258.html",
+      "fetched_at": "2026-12-06T12:21:38"
+    },
+    {
+      "date": "2026-12-06",
+      "district": "ambikapur",
+      "category": "Healthcare & Public Health",
+      "theme": "health_facility_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "शिविर में लोगों की मुफ्त में की गई स्वास्थ्य जांच",
+      "summary_en": "Auto-classified: Healthcare & Public Health related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/free-health-check-up-of-people-was-done-in-the-camp-dbp-139898560.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -4073,14 +4466,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-06",
-      "district": "raipur",
+      "district": "raigarh",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "पुलों में पेंटिंग का खेल : अंडरब्रिजों की रंगत सालभर में उतरी, पीडब्ल्यूडी पर चढ़ा खर्च का रंग... 2 करोड़ खर्चेंगे; पूरा बजट ‘पश्चिम’ के लिए",
+      "headline_hi": "रायगढ़ में रेलवे पटरी पर युवक ने किया सुसाइड : इलाज के लिए रायगढ़ पहुंचा था, घटना के कारणों की जांच में जुटी पुलिस",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/painting-game-in-bridges-dbp-139899685.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-youth-suicide-train-track-chakradhar-nagar-railway-incident-139904571.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -4097,6 +4490,18 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-06",
+      "district": "rajnandgaon",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "पार्किंग में अतिक्रमण से लोग परेशान हो रहे",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/encroachment-in-parking-space-is-troubling-people-dbp-139898907.html",
+      "fetched_at": "2026-12-06T12:21:38"
+    },
+    {
+      "date": "2026-12-06",
       "district": "kondagaon",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
@@ -4105,18 +4510,6 @@ window.DASHBOARD_DATA = {
       "headline_hi": "फरसगांव के नागरिकों ने पुलिस को CCTV कैमरे दिए : अपराध और संदिग्ध गतिविधियों पर नजर रखने में मिलेगी मदद",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/kondagaon/news/farasgaon-citizens-install-cctv-police-surveillance-security-139903712.html",
-      "fetched_at": "2026-12-06T12:21:38"
-    },
-    {
-      "date": "2026-12-06",
-      "district": "rajnandgaon",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "राजनांदगांव में अतिक्रमण हटाने पहुंची निगम की टीम का विरोध : आयुक्त और भाजपा नेता के बीच बहस, पुलिस-भीड़ में धक्का-मुक्की; JCB से हटाया अतिक्रमण",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/rajnandgaon-encroachment-drive-controversy-commissioner-bjp-leader-139901364.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -4133,26 +4526,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-06",
+      "district": "raipur",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "पुलों में पेंटिंग का खेल : अंडरब्रिजों की रंगत सालभर में उतरी, पीडब्ल्यूडी पर चढ़ा खर्च का रंग... 2 करोड़ खर्चेंगे; पूरा बजट ‘पश्चिम’ के लिए",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/painting-game-in-bridges-dbp-139899685.html",
+      "fetched_at": "2026-12-06T12:21:38"
+    },
+    {
+      "date": "2026-12-06",
       "district": "rajnandgaon",
       "category": "Municipal Governance & Urban Infrastructure",
       "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "पार्किंग में अतिक्रमण से लोग परेशान हो रहे",
+      "headline_hi": "राजनांदगांव में अतिक्रमण हटाने पहुंची निगम की टीम का विरोध : आयुक्त और भाजपा नेता के बीच बहस, पुलिस-भीड़ में धक्का-मुक्की; JCB से हटाया अतिक्रमण",
       "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/encroachment-in-parking-space-is-troubling-people-dbp-139898907.html",
-      "fetched_at": "2026-12-06T12:21:38"
-    },
-    {
-      "date": "2026-12-06",
-      "district": "raigarh",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
-      "is_civic_problem": true,
-      "headline_hi": "रायगढ़ में रेलवे पटरी पर युवक ने किया सुसाइड : इलाज के लिए रायगढ़ पहुंचा था, घटना के कारणों की जांच में जुटी पुलिस",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/raigarh-youth-suicide-train-track-chakradhar-nagar-railway-incident-139904571.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/rajnandgaon-encroachment-drive-controversy-commissioner-bjp-leader-139901364.html",
       "fetched_at": "2026-12-06T12:21:38"
     },
     {
@@ -4205,14 +4598,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
-      "district": "balrampur",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "district": "kabirdham",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "महान नदी में डूबने से दो बच्चियों की मौत : बलरामपुर के परसवारकला गांव के बच्चों संग नहाने गई थीं, गहरे पानी में डूबीं",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/balrampur-paraswarkala-mahan-river-drowning-accident-news-139895194.html",
+      "headline_hi": "खरीदी केंद्र शिफ्ट होते ही मजदूरों की हड़ताल शुरू",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/workers39-strike-begins-as-soon-as-the-procurement-center-is-shifted-dbp-139890036.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4253,6 +4646,18 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
+      "district": "gariyaband",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
+      "severity": "Medium",
+      "is_civic_problem": true,
+      "headline_hi": "ओडिशा ने धान तस्करी रोकने सड़क खोदकर रास्ता बंद किया : 12 से 15 फीट लंबी और करीब 3 फीट गहरी खुदाई, पंचायत ने छत्तीसगढ़ की जमीन बताई",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/gariyaband/news/odisha-chhattisgarh-border-road-dig-controversy-dhan-taskari-gariaband-139893204.html",
+      "fetched_at": "2026-12-05T12:25:33"
+    },
+    {
+      "date": "2026-12-05",
       "district": "kabirdham",
       "category": "Education & Schools",
       "theme": "school_issue_auto",
@@ -4289,26 +4694,26 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
-      "district": "gariyaband",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
-      "severity": "Medium",
+      "district": "raipur",
+      "category": "Corruption & Financial Fraud",
+      "theme": "financial_fraud_auto",
+      "severity": "High",
       "is_civic_problem": true,
-      "headline_hi": "ओडिशा ने धान तस्करी रोकने सड़क खोदकर रास्ता बंद किया : 12 से 15 फीट लंबी और करीब 3 फीट गहरी खुदाई, पंचायत ने छत्तीसगढ़ की जमीन बताई",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/gariyaband/news/odisha-chhattisgarh-border-road-dig-controversy-dhan-taskari-gariaband-139893204.html",
+      "headline_hi": "DMF घोटाला, टुटेजा 10 दिसंबर तक ED रिमांड पर : 140 करोड़ तक गड़बड़ी का अनुमान, करीबियों को ठेके दिलाने का आरोप; घर से दस्तावेज खंगाले",
+      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/dmf-scam-raipur-anil-tuteja-ed-remand-raid-investigation-139890859.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
       "date": "2026-12-05",
-      "district": "kabirdham",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "district": "balrampur",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "खरीदी केंद्र शिफ्ट होते ही मजदूरों की हड़ताल शुरू",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/kabirdham/news/workers39-strike-begins-as-soon-as-the-procurement-center-is-shifted-dbp-139890036.html",
+      "headline_hi": "महान नदी में डूबने से दो बच्चियों की मौत : बलरामपुर के परसवारकला गांव के बच्चों संग नहाने गई थीं, गहरे पानी में डूबीं",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/balrampur/news/balrampur-paraswarkala-mahan-river-drowning-accident-news-139895194.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4421,14 +4826,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
-      "district": "raipur",
-      "category": "Public Protest & Citizen Grievance",
-      "theme": "protest_grievance_auto",
+      "district": "rajnandgaon",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "गांवों के हेल्थ सेंटरों में जांचें घटीं : पहले होती थीं वो भी बंद; सैंपल रायपुर भेज रहे",
-      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/testing-decreased-in-village-health-centers-dbp-139889517.html",
+      "headline_hi": "प्लास्टिक के कचरे से पटा मोहारा रोड, सफाई भी नहीं",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/mohra-road-is-covered-in-plastic-waste-and-is-not-even-cleaned-dbp-139888040.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4450,9 +4855,9 @@ window.DASHBOARD_DATA = {
       "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "तुमड़ीबोड़ संकुल खेलों में मचानपार स्कूल चैंपियन",
+      "headline_hi": "6 दिसंबर को होगी सहायक शिक्षक परीक्षा",
       "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/machanpar-school-champion-in-tumribod-complex-games-dbp-139889328.html",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/assistant-teacher-exam-will-be-held-on-december-6-dbp-139889096.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4469,14 +4874,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
-      "district": "rajnandgaon",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "district": "korba",
+      "category": "Municipal Governance & Urban Infrastructure",
+      "theme": "municipal_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "महेश नगर इलाके में नियमित सफाई नहीं",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/no-regular-cleaning-in-mahesh-nagar-area-dbp-139888036.html",
+      "headline_hi": "कोरबा में दो चाकूबाजी की घटनाओं के 3 आरोपी गिरफ्तार : पैदल जुलूस निकाला, पुलिस ने आरोपियों से लगवाए नारे, आरोपियों में 1 नाबालिग भी शामिल",
+      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-crime-news-knife-attack-robbery-bike-gang-cctv-footage-139894115.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4530,37 +4935,37 @@ window.DASHBOARD_DATA = {
     {
       "date": "2026-12-05",
       "district": "rajnandgaon",
-      "category": "Education & Schools",
-      "theme": "school_issue_auto",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "6 दिसंबर को होगी सहायक शिक्षक परीक्षा",
-      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/assistant-teacher-exam-will-be-held-on-december-6-dbp-139889096.html",
+      "headline_hi": "महेश नगर इलाके में नियमित सफाई नहीं",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/no-regular-cleaning-in-mahesh-nagar-area-dbp-139888036.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
       "date": "2026-12-05",
       "district": "rajnandgaon",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "category": "Education & Schools",
+      "theme": "school_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "प्लास्टिक के कचरे से पटा मोहारा रोड, सफाई भी नहीं",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/mohra-road-is-covered-in-plastic-waste-and-is-not-even-cleaned-dbp-139888040.html",
+      "headline_hi": "तुमड़ीबोड़ संकुल खेलों में मचानपार स्कूल चैंपियन",
+      "summary_en": "Auto-classified: Education & Schools related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/rajnandgaon/news/machanpar-school-champion-in-tumribod-complex-games-dbp-139889328.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
       "date": "2026-12-05",
       "district": "raipur",
-      "category": "Water Supply & Sanitation",
-      "theme": "water_sanitation_issue_auto",
+      "category": "Public Protest & Citizen Grievance",
+      "theme": "protest_grievance_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "गाड़ी वाला नहीं आएगा... घरों में ही रहेगा कचरा : 260 गाड़ियां, 880 कर्मी, फिर भी नहीं सुधरा कचरा कलेक्शन, हर तरफ गंदगी",
-      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/the-garbage-collector-will-not-come-the-garbage-will-remain-in-the-houses-dbp-139889493.html",
+      "headline_hi": "गांवों के हेल्थ सेंटरों में जांचें घटीं : पहले होती थीं वो भी बंद; सैंपल रायपुर भेज रहे",
+      "summary_en": "Auto-classified: Public Protest & Citizen Grievance related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/testing-decreased-in-village-health-centers-dbp-139889517.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4573,18 +4978,6 @@ window.DASHBOARD_DATA = {
       "headline_hi": "शराब घोटाला, विकास अग्रवाल की कस्टोडियल रिमांड 7 दिन बढ़ी : 10 दिसंबर तक EOW के अधिकारी करेंगे पूछताछ, संपत्तियों की खंगाल रही जानकारी",
       "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
       "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/chhattisgarh-liquor-scam-vikas-agarwal-subbu-remand-eow-update-139891290.html",
-      "fetched_at": "2026-12-05T12:25:33"
-    },
-    {
-      "date": "2026-12-05",
-      "district": "raipur",
-      "category": "Corruption & Financial Fraud",
-      "theme": "financial_fraud_auto",
-      "severity": "High",
-      "is_civic_problem": true,
-      "headline_hi": "DMF घोटाला, टुटेजा 10 दिसंबर तक ED रिमांड पर : 140 करोड़ तक गड़बड़ी का अनुमान, करीबियों को ठेके दिलाने का आरोप; घर से दस्तावेज खंगाले",
-      "summary_en": "Auto-classified: Corruption & Financial Fraud related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/dmf-scam-raipur-anil-tuteja-ed-remand-raid-investigation-139890859.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
@@ -4625,14 +5018,14 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-05",
-      "district": "korba",
-      "category": "Municipal Governance & Urban Infrastructure",
-      "theme": "municipal_issue_auto",
+      "district": "raipur",
+      "category": "Water Supply & Sanitation",
+      "theme": "water_sanitation_issue_auto",
       "severity": "Medium",
       "is_civic_problem": true,
-      "headline_hi": "कोरबा में दो चाकूबाजी की घटनाओं के 3 आरोपी गिरफ्तार : पैदल जुलूस निकाला, पुलिस ने आरोपियों से लगवाए नारे, आरोपियों में 1 नाबालिग भी शामिल",
-      "summary_en": "Auto-classified: Municipal Governance & Urban Infrastructure related story (see Hindi headline for detail).",
-      "url": "https://www.bhaskar.com/local/chhattisgarh/korba/news/korba-crime-news-knife-attack-robbery-bike-gang-cctv-footage-139894115.html",
+      "headline_hi": "गाड़ी वाला नहीं आएगा... घरों में ही रहेगा कचरा : 260 गाड़ियां, 880 कर्मी, फिर भी नहीं सुधरा कचरा कलेक्शन, हर तरफ गंदगी",
+      "summary_en": "Auto-classified: Water Supply & Sanitation related story (see Hindi headline for detail).",
+      "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/the-garbage-collector-will-not-come-the-garbage-will-remain-in-the-houses-dbp-139889493.html",
       "fetched_at": "2026-12-05T12:25:33"
     },
     {
